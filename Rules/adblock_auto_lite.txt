@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: DrrTacumOMGXOryhfx715Q
-! Title: 混合规则精简版(更新日期2026-12-03 18:15:29)
-! Version: 20261203181529
+! Checksum: oPk3b0hxAcXAbiym4r5FbQ
+! Title: 混合规则精简版(更新日期2026-12-04 16:56:46)
+! Version: 20261204165646
 ! Expires: 12 hours (update frequency)
-! Last modified: 2026-12-03 18:15:29
+! Last modified: 2026-12-04 16:56:46
 ! Human Count: 6.5w
-! Blocked Filters: 65011
+! Blocked Filters: 65214
 ! Description: 合并于各种知名的Adblock规则，适用于移动端轻量的浏览器，例如 VIA / Rian / B仔浏览器
 ! Homepage: https://lingeringsound.github.io/adblock_auto
 ! GitHub Homepage: https://github.com/lingeringsound/adblock_auto
@@ -15,7 +15,7 @@
 ! Github Raw CDN Link: https://cdn.jsdelivr.net/gh/lingeringsound/adblock_auto@main/Rules/adblock_auto_lite.txt
 
 
-! >>>>>> 通配符规则 · 5.0k (5011) <<<<<<
+! >>>>>> 通配符规则 · 5.0k (5013) <<<<<<
 $domain=ads.adxadserv.com|adserver.juicyads.com|cs.adxpansion.com|olmsoneenh.info|static.javhd.com|syndication.exosrv.com
 $third-party,domain=hentai2read.com|porn-tube-club.com
 $third-party,~script,~stylesheet,domain=xs77.cc|xs77.com|xs77.buzz|xs77.cn|xs77.xyz
@@ -720,6 +720,7 @@ $websocket,domain=pornhub.com|redtube.com|redtube.com.br|tube8.com|tube8.es|tube
 .com/sh/to/$script,third-party,xmlhttprequest
 .com/sh/to/*$third-party
 .com/sitejs/hansan.js
+.com/smartpop
 .com/smartpop/$third-party
 .com/sn/*?*&*id=2032069$third-party
 .com/solid.gif?z=*=*=*=$third-party
@@ -901,7 +902,6 @@ $websocket,domain=pornhub.com|redtube.com|redtube.com.br|tube8.com|tube8.es|tube
 .doublepimp.com^$third-party
 .ecommtools.com^
 .eu/ads/
-.fcportables.com/*.bundle.js|$script,domain=fcportables.com
 .fun/$domain=123dua.com|qiqidu.net
 .fun/$third-party,domain=1kans.net|97s1.com|97s3.com|97s8.com|applnn.cc|biquge100.net|btmovi.kim|btsj6.com|colamanhua.com|cppg.cc|cppg.com|cppg.xyz|cqjschungao.com|d53px.com|dm99.me|dydytt.net|eeexun.com|fuwen123.com|haitangdushu.com|heshang123.com|huang1111.cn|ijjxs.net|iyungong.com|junhun520.app|junhun520.com|junhun520.net|laiksw.cc|ledlmw.com|lengmen.org|lengmenbook.com|lengmenread.com|lookmht.com|mobidushu.com|myfeiyanqing.com|myhaitang.net|mylengmen.com|mylewen.com|myshenye.com|newhaitang.com|newpopo.com|nmddd.com|peakread.com|qianlimaerp.com|rourouwu.info|sadhub.org|shenyedushu.com|soosadfun.com|sqruitu.com|sthuojia.net|tangsanshu.info|tinghao8.com|tinghaodebook.com|toosadfun.com|txtduo.org|xhzysh.com|xiakexsw.app|xiakexsw.cc|xiakexsw.com|xiakexsw.info|xiakexsw.org|yhdmp.net|yhdmz.org|yhpdm.com|yinghua8.tv|yinghuacd.com|yinghuavideo.com|youwu.com|youwu.im|ziyungong.org|zongcai666.com|tangsanshu.la
 .fun/*.jss?17*&r=0$third-party
@@ -2461,6 +2461,7 @@ $websocket,domain=pornhub.com|redtube.com|redtube.com.br|tube8.com|tube8.es|tube
 /cjs/cprt.js$domain=dailygh.com|xgcartoon.com|twxgct.com
 /click.php?key=*&zone_id=
 /click?adv=
+/click?key=*CPA&
 /clicktotal/ClickTotal.js
 /clientapi/app/getinfo?appid=*&android=true$third-party
 /cloud_theme/build/js/script.min.php$domain=clik.pw
@@ -4880,6 +4881,7 @@ $websocket,domain=pornhub.com|redtube.com|redtube.com.br|tube8.com|tube8.es|tube
 ?tid=$domain=go-mp3.com
 ?usid=*&utid=
 ?wppaszoneid=$subdocument
+?z=*&rb=$third-party,xmlhttprequest
 _120_600.
 _120_600_
 _120x240.
@@ -5029,7 +5031,7 @@ xn--*.*/ins/js/*16$third-party,script
 zhaotianbao1.cn/*/ywy*.apk$~third-party
 ! >>>>>> 通配符规则 结束 <<<<<<
 
-! >>>>>> 域名规则 · 3.9w (39469) <<<<<<
+! >>>>>> 域名规则 · 4.0w (39665) <<<<<<
 |https://m.frgls.com/js/*.js?v=
 ||*ggua.xyz^$third-party
 ||*ui4pdu*.*$third-party,~media,~image,~stylesheet
@@ -5201,7 +5203,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||1.ajiyuming.com^
 ||1.arpun.com^
 ||1.bh5.com.cn^
-||1.ccriff5fggzexg95.cyou^
 ||1.codesdq.com^
 ||1.codezh.com^
 ||1.doudouditu.com^
@@ -5377,7 +5378,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||157.90.183.248^
 ||158.247.208.
 ||158.247.208.115^
-||158e65a1db.com^
 ||159i.com/nd/b_slest.php
 ||159i.com/nd/scxd.js
 ||159i.com/sxxd.js
@@ -5563,6 +5563,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||1gj8lhfa1.com^
 ||1gqd0o687z.com^
 ||1gr.cz/*/js/uni/paticka.js$domain=idnes.cz
+||1gr.cz/u/idn4/reklama
 ||1gvzhr49e.com^
 ||1h90ydceq.com^
 ||1hcgomshd.com^
@@ -5879,6 +5880,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||29spp.com/js/tj.js
 ||29y7be9g7unipo3em8nf7jqv11l51iflxu.cfd^
 ||29zle9rx4.com^
+||2aefgbf.de^
 ||2agmk5mh07.com^
 ||2annalea.com^
 ||2bguv53rv.com^
@@ -5918,6 +5920,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||2haxnvf7i.com^
 ||2hiu.com^$third-party
 ||2hlcovn7n.com^
+||2hmqmu59nulbhhxutpl4ty9.cfd^
 ||2hqxy07fw.com^
 ||2i93en16s9.com^
 ||2iiyrxk0.com^
@@ -6136,7 +6139,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||3ec9296eb8.9d8fd97816.com^
 ||3edxfxomz.com^
 ||3f1l3f80xm.com^
-||3f47f5f38f.com^
 ||3f6e7oacgi.com^
 ||3fcu1sqox2.com^
 ||3g.cn/baidualading/
@@ -6382,6 +6384,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||4yduy53ik.com^
 ||4yvmqfrxyl4whuzi87g24z91lbwbqmcn5.rest^
 ||4z48fqo12n.com^
+||4z6d2u4uu.com^
 ||4zm6p17ppr.com^
 ||5.45.79.15^
 ||5.61.55.143^
@@ -6657,6 +6660,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||5xdmw.com/tb.jpg
 ||5xdz5pz072.com^
 ||5xg31saxfv.com^
+||5xtzotxpwqcobg.cfd^
 ||5xv573givjgnpty9kc5g.cfd^
 ||5xvtbbvb6.com^
 ||5y85wofteebmn44nl2nkwmb69.cfd^
@@ -6767,7 +6771,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||6b9wbbjf5s.com^
 ||6bgubwkwoh.com^
 ||6bhpgthebtz.bw7tw1io4he45pxwpo9p.cyou^
-||6blw4whh5lc83lji3y7q2l83m.cfd^
 ||6c3128gnpnxj92.cfd^
 ||6c34boi06m.com^
 ||6cmxoje5k.com^
@@ -7019,7 +7022,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||8002v.com^$~third-party
 ||804uptpbx.com^
 ||8052qydk7.com^
-||8058780d2e.1fede51fa6.com^
 ||8070kk.com/statics/js/guo
 ||80753325p.com^
 ||80juqing.com^
@@ -7196,7 +7198,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||90oo.com/tp/hg
 ||90oo.com/tp/msn.jpg
 ||90tsdpml6.com^
-||91.gthyh6v842zvoxvnk1lpff8y8en2jx4t.cfd^
 ||9112rj8wo.com^
 ||9129666tp.com^$domain=9xav.cc
 ||913v.tp38iguht9eylfq4yk3iepkcu2pi6l.cfd^
@@ -7392,7 +7393,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||9vmbje748.com^
 ||9wcn.com/gcld/500.gif
 ||9wkvbvm90.com^
-||9xeqynu3gt7c.com^
 ||9xhbw9ypbcn7biz.cfd^
 ||9xhj77p911i.ijlwmqp3iq6c7gcxpnrfy52.cyou^
 ||9xkm7mneyyyier7vr.x2ef1wfjk2xc9xp67.cyou^
@@ -7628,7 +7628,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||aaenv48847h.com^$script
 ||aaepddlontgge.online^
 ||aafns.xyz^
-||aafrjewsszwiv.site^
 ||aafuck.xyz^$third-party
 ||aag.yahooapis.jp^
 ||aagm.link^
@@ -7700,6 +7699,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||abgcrap.icu^
 ||abgixxupwhfnem.com^
 ||abh.jp^
+||abiddencatena.com^
 ||abidersstaio.com^
 ||abidetoucans.cyou^
 ||abiencegingko.cfd^
@@ -7774,13 +7774,12 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||abtest.swrve.com^
 ||abtfliping.top^
 ||abtrcker.com^
-||abtsofhqtqdnl.online^
 ||abtthlftcjqoz.site^
 ||abumzucpahxqo.online^
 ||abundantcoin.com^
+||abuseedecury.click^
 ||abusivejaped.com^
 ||abxbcuordows.in^
-||abxcsiahbpqmw.space^
 ||ac*.786ip.com^
 ||ac*.faxingchina.com^
 ||ac-baidu.90dao.com/inject.js
@@ -7854,6 +7853,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ackzany.com^
 ||aclktrkr.com^
 ||aclokcbpoa.in^
+||aclpbkaabr.com^
 ||acmexxx.com^$third-party
 ||acoasmvariermunguba.cyou^
 ||acode.b2b.cn/JS/
@@ -7867,6 +7867,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||acquiredeceasedundress.com^
 ||acquireuser.com^
 ||acquisitionhonestlybough.com^
+||acquitsurfspeeding.com^
 ||acqxgk1an3.com^
 ||acrcfafzktrda.website^
 ||acridtwist.com^
@@ -8369,7 +8370,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||adoperatorx.com^
 ||adopexchange.com^
 ||adopstar.uk^
-||adoptum.net^
 ||adorableanger.com^
 ||adorableattention.com^
 ||adorablebass.com^
@@ -8384,6 +8384,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||adpai.thepaper.cn^
 ||adpaths.com^
 ||adpatrof.com^
+||adpeepshosted.com^$third-party
 ||adperium.com^
 ||adpia.vn^$third-party
 ||adpicmedia.net^
@@ -9416,7 +9417,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||adzmobi.com^
 ||adzp.cn^
 ||ae33d7ee85.029519cbdc.com^
-||aecialcanape.cfd^
 ||aed08832da.com^
 ||aedilealumnae.cyou^
 ||aeeg5idiuenbi7erger.com^
@@ -9525,6 +9525,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||aflhkdvbodedp.site^
 ||afm01.com^
 ||afnbpym.com^
+||afnkxpqtgopan.site^
 ||afocus.com.cn/s?
 ||afodreet.net^
 ||aforearound.com^
@@ -9557,6 +9558,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||agaritagabling.com^
 ||agatarainpro.com^
 ||agatebrook.info^
+||agateharbor.biz^
 ||agateisland.mobi^
 ||agatelilac.com^
 ||agbcrilvyxnoeb.com^
@@ -9580,6 +9582,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||agileformer.com^
 ||agileskincareunrented.com^
 ||agilesrv.com^
+||agistskronur.com^
 ||agiyftyfyopyf.site^
 ||agjtgdwqnokwo.space^
 ||agkiswnwkklqt.space^
@@ -9624,7 +9627,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ahfhmvd0vf.com^
 ||ahfzarmewfrwz.space^
 ||ahgame.com/js/new_ad.js
-||ahgrlvcedusvr.site^
 ||ahhgpywevknoz.com^
 ||ahlife.com/api.php?mod=adv&
 ||ahm.135320.com^
@@ -9763,7 +9765,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ajazaci.icu^
 ||ajc1d0k4nr.com^
 ||ajcode.co^$third-party
-||ajdcvrkvbwdrp.online^
 ||ajdfwamz.com^
 ||ajdivotdelbloab24.jio.com^
 ||ajfnee.com^
@@ -9785,7 +9786,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ajump2.com^
 ||ajvznxaox.com^
 ||ajxx98.online^
-||ajz2kq4y.xyz^
 ||ajzopkotbafj.in^
 ||ak-ads-ns.prisasd.com^
 ||ak-is2.net^
@@ -9851,6 +9851,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||aldoct.xyz^
 ||aldtop.com/scrtips/
 ||aleapeact.club^
+||alegerpitangaganzie.cfd^
 ||aleldrodm.com^
 ||alenreysonglirine.cfd^
 ||aleppoaswoonends.cyou^
@@ -9950,7 +9951,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||alkhwvzuifbeu.website^
 ||allbeauty.com.tw/GoldPrice/*_CF.php
 ||alldatenow.com^
-||allegesswotted.cfd^
 ||allegianceenableselfish.com^
 ||alleliteads.com^
 ||alleviatepracticableaddicted.com^
@@ -10025,6 +10025,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||alu.cn/Ashx/AjaxGuangGao.
 ||alu.cn/aluTrade/Fragments/ListAdvertisementProductsHandler.
 ||alu.cn/alutg/
+||alulmjfdcqkfm.space^
 ||aluminumoutageprovince.com^
 ||alvelospulpous.com^
 ||alveolicrossed.click^
@@ -10092,10 +10093,10 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||amftsawknf.com^
 ||amgdgt.com^
 ||amiabledelinquent.com^
-||amiceroper.cyou^
 ||amidonbobtail.com^
 ||amidoxypochard.com^
 ||amidsttruly.com^
+||amiematsuri.rest^
 ||amillionads.com^
 ||aminopay.net^
 ||amirprinkskineses.cyou^
@@ -10108,7 +10109,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||amon1.net^
 ||amongstmask.com^
 ||amoralstern.com^
-||amoretvisor.com^
 ||amorinienos.com^
 ||amoyprecary.cyou^
 ||amphitqakalf.in^
@@ -10212,6 +10212,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||anivisual.net/mim*.js|$script,domain=anivisual.net
 ||anjavjkadvun.in^
 ||anjkjnbvnarap.website^
+||anjoubyliner.rest^
 ||anjuke.com^*/ajax/business_area_search/
 ||ankangwang.com/js/info.js
 ||ankolisiloam.com^
@@ -10276,6 +10277,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||antrumciphers.click^
 ||anun.comicsarmy.com^
 ||anuransareg.click^
+||anvwwcwtnasco.website^
 ||anwaoomjbxmdy.site^
 ||anwexda.com^
 ||anxiousapples.com^
@@ -10313,6 +10315,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||apapuacauthong.com^
 ||apbrum.com^
 ||apbrumavwr.in^
+||apeffwzvzqpks.online^
 ||apepticvolost.click^
 ||apewirelessdiscard.com^
 ||apfwuxficrfkr.website^
@@ -10354,6 +10357,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||api.cgyx.tv^
 ||api.cloudmobi.net
 ||api.cm.adv.br^
+||api.coinmarketcap.com/content/*/ad-banner/
 ||api.dmcdn.net/all.js$domain=gotv.ctitv.com.tw
 ||api.ettoday.net/app/*/get_app_adlist^
 ||api.ezadsystem.com^
@@ -10394,6 +10398,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||api.plebmasters.de/v*/announcements/
 ||api.plyair.com^
 ||api.pubfinity.com^
+||api.redgifs.com/v*/adv/
 ||api.redgifs.com/v*/feeds/modules
 ||api.revenuads.com^
 ||api.rtnews.pro^
@@ -10456,6 +10461,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||apnqvhqlhzvhc.site^
 ||apomvljiamzin.online^
 ||apophishoggism.cfd^
+||apopylesensize.click^
 ||aporodiko.com^
 ||aposiabordel.rest^
 ||apotomecoria.com^
@@ -10644,6 +10650,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||arnattounname.rest^
 ||aromadenotes.cyou^
 ||aromamirror.com^
+||aromatacolage.cyou^
 ||aroundcommoditysway.com^
 ||arouseunended.rest^
 ||arpencmdr.com^
@@ -10700,6 +10707,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||asdtcogh.in^
 ||asensoithecb.com^
 ||aseptichylicwrast.cyou^
+||aseptolalmonry.com^
 ||aserve1.net^
 ||asewlfjqwlflkew.com^
 ||asfaocttaado.com^
@@ -10789,9 +10797,11 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||assoc-amazon.com^
 ||associesashoonconks.cyou^
 ||assp.sohu.com^
+||assurgehopis.cfd^
 ||astelicbanes.com^
 ||asterdrizzle.org^
 ||astermountain.com^
+||asterspace.biz^
 ||asthmanotchcave.com^
 ||astjigglypuffchan.com^
 ||astoapsu.com^
@@ -10850,6 +10860,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||atonato.de^
 ||atool.org/res/ads/
 ||atpm.cn^
+||atppyavdozeqz.website^
 ||atraff.com^
 ||atresiaworker.click^
 ||atrgprhdzfhfb.online^
@@ -10858,6 +10869,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||atrophychumpreentry.com^
 ||atsg.me^
 ||att.ydss.cn/attachments/portal/
+||attaccoopinion.com^
 ||attacheatableoverlabor.com^
 ||attached-spare.com^
 ||attacksveteran.com^
@@ -10870,6 +10882,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||attentivecategory.com^
 ||attentivetorches.com^
 ||atti.com^
+||atticequiles.com^
 ||attirecideryeah.com^
 ||attr-shift.dotabuff.com^
 ||attractionbanana.com^
@@ -10887,7 +10900,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||aty.sohu.com/v?
 ||atyun.com/wp-content/themes/xmag/js/ad.js
 ||au.adhacker.online^$third-party
-||aubainebrowny.cfd^
 ||aubghm.com^
 ||auburn9819.com^
 ||aucdn.net^
@@ -11039,7 +11051,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||awesome-blocker.com^
 ||awesomeoval.info^
 ||awesomeststuff.com^
-||awgrxtcvxnjqa.online^
 ||awgsaxnzev.in^
 ||awheftdbl.com^
 ||awifi.cn^$third-party
@@ -11095,11 +11106,11 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||axuzesiruriiv.site^
 ||axvhirojna.in^
 ||axxab.live/sj.php
+||axxacvga.in^
 ||axxxrckuzfgml.site^
 ||ay.delivery^
 ||ay267.com^
 ||ayads.co^
-||ayadsdyieahbn.space^
 ||aybhalkar.com^
 ||aybikaemg.com^
 ||aybyrsiypzevk.site^
@@ -11139,6 +11150,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||azuremystique.com^
 ||azurestealth.com^
 ||azuriteorthiteguaymie.cyou^
+||azxcljvmqsmjl.website^
 ||azxhnt.uniformadvantage.com^
 ||azygotesonless.com^
 ||azyjrqcjgumwk.space^
@@ -11209,7 +11221,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||b8o9c4s42l.com^
 ||b9282.vip^
 ||b96ad0ea97.5613ea8c7d.com^
-||b9d2dc5fbc.e4f794fa51.com^
 ||b9h.r7bzzonfb3v5gpm2tzi.cfd^
 ||b9jda4zig.com^
 ||ba5la9ccq.com^
@@ -11217,6 +11228,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||baalizekoussogrommet.cfd^
 ||bab026ad05.6c7000c257.com^
 ||babbitafd.com^
+||babeannex.work^
 ||babepedia.com/banners/
 ||babicheswivet.com^
 ||babqhlapt.com^
@@ -11501,7 +11513,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||bauddoih.com^
 ||baukhutocm.com^
 ||bauval.org^
-||bavaroylocker.cyou^
 ||bavei.com/img/*.png
 ||bawdybalance.com^
 ||bawdybeast.com^
@@ -11638,8 +11649,8 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||bdfst.thepornstar.com^
 ||bdgest.com/js/site.js?
 ||bdgg.qjy168.com^
+||bdgjxsspyupcn.site^
 ||bdhtfxzke.icu^
-||bdikjljwzgycz.space^
 ||bdimg.com/brands/yxtg/source/juhe-v2.js
 ||bdimg.com/muzhi/adwap/top-banner.jpg
 ||bdimg.com/newmap/static/common/images/nav-ad_
@@ -11749,6 +11760,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||befirstcdn.com^
 ||befophumesklater.cyou^
 ||beforeitsnews.com/img/banner
+||beganiwishram.com^
 ||begbbvroxfigi.website^
 ||beginnerpancake.com^
 ||beglideanvil.rest^
@@ -11773,6 +11785,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||beizi.biz^
 ||bejson.com/static/la.
 ||beknowngluerszymoses.cfd^
+||belabortechousyappers.cyou^
 ||belavoplay.com^
 ||beldooschae.com^
 ||beliefnormandygarbage.com^
@@ -11805,6 +11818,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||bendibao.com*/tuangou.gif
 ||bendibao.com/mo/adm_iframe.htm?
 ||benefit-ads.com^
+||bengaldoppio.cfd^
 ||beniluuxen.com^
 ||benoopto.com^
 ||benrif-solutions.com^
@@ -11934,7 +11948,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||bhaldailm.com^
 ||bhaoea.cn^
 ||bharuwwiroj.in^
-||bhbydrisbxmnu.site^
 ||bhcumsc.com^
 ||bheknoinum.com^
 ||bhfczdyxxggdt.space^
@@ -11944,6 +11957,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||bhjkpnfsgejvo.com^
 ||bhmnnpzrokbrj.online^
 ||bhpobyrxozcod.site^
+||bhpzpppfrgwww.space^
 ||bhstuwcljiapv.space^
 ||bhx4vpuit9.com^
 ||bhzlnqdgqg.com^
@@ -11951,6 +11965,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||bi.uu4uv9khk6iv4x.cyou^
 ||bi.yeshen.com^
 ||bi25.cc/js/hf
+||biaboaethusatawkee.cyou^
 ||bian-min.com/javascript/a/detail.js
 ||biancasunlit.com^
 ||biancheng.net/uploads/ggxc/
@@ -12027,7 +12042,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||bikinginspire.com^
 ||bikiniscoproseendmost.cyou^
 ||bilaloclipper.cfd^
-||bilandrecrowntriceps.cyou^
 ||bilibilijj.com/image/right_bottom.gif
 ||bilingualgeek.com^
 ||bilinovel.com/scripts/zation.js
@@ -12121,7 +12135,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||bisonads.com^
 ||bistoury55.com^
 ||bistrebarbell.cyou^
-||bistrebraes.cyou^
 ||bistrosflu.com^
 ||bitadexchange.com^
 ||bitauto.com/js/sense*.js
@@ -12162,6 +12175,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||bjnyfav.xyz^
 ||bjpgvtscpiohh.site^
 ||bjs.faxingzhan.com^
+||bjsldgjjisnew.online^
 ||bjsr03odzu.com^
 ||bjsvp*.space^
 ||bjuojadykz.com^
@@ -12253,6 +12267,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||blismedia.com^
 ||blisscalendar.com^
 ||blissfulcrescendo.com^
+||blissfulisland.pro^
 ||blissfullagoon.com^
 ||blissfullyzebra.com^
 ||blisterpompey.com^
@@ -12280,7 +12295,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||blogterest.net/regular/?i=$subdocument
 ||blondspeaker.com^
 ||blondtongue.com^
-||blooiedairioaters.qpon^
 ||bloomsend.com^
 ||blossomstorm.com^
 ||blotternongoulan.cyou^
@@ -12541,6 +12555,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||boundlessargument.com^
 ||boundlessbrake.com^
 ||boundlessveil.com^
+||bouragepiuriwastrie.cyou^
 ||bourrepardale.com^
 ||boutmewasobea.org^
 ||bovinetimingunsaddle.com^
@@ -12568,6 +12583,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||boyloves.fun^*/img/20*.gif
 ||boyunakylie.com^
 ||boyyeykcleeza.website^
+||boyzyehxhigco.space^
 ||bp.blogspot.com/*.gif$domain=nung2hdd.com|nanamovies.me
 ||bp44bqnvdb.com^
 ||bp8mct71pn.com^
@@ -12588,7 +12604,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||bqgeu.com/js/h$script
 ||bqiapp.com/api/config/ad?
 ||bqmbcznkaz.icu^
-||bqohmtzgtwyvi.space^
 ||bqpcskkdvwscs.online^
 ||bqplydkjst.com^
 ||bqqg.cc/n.
@@ -12613,6 +12628,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||brainybasin.com^
 ||brainynut.com^
 ||brairdalleger.cfd^
+||brakedteacup.rest^
 ||branch20.top^
 ||branchborder.com^
 ||branchflame.com^
@@ -12634,7 +12650,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||braveryriftraining.com^
 ||bravoporn.com/v/if2
 ||bravoteens.com/ta/
-||brawlyslings.cfd^
 ||brazilhaycock.com^
 ||brb3mb25zg.com^
 ||breadbalance.com^
@@ -12767,6 +12782,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||bsplh.cn^
 ||bspyoibtwrrc.com^
 ||bstgms4y.com^
+||bstknvimlfpkm.website^
 ||bstream.channelcom.tech^
 ||bsvjhqbhbkfga.space^
 ||bswpzhhfjjqxv.website^
@@ -12829,6 +12845,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||buddycanvas.com^
 ||budgetezy.org^
 ||budtawney.com^
+||budzuhvgyppka.site^
 ||buffaloviolet.com^
 ||buffooncountabletreble.com^
 ||bufingarribes.com^
@@ -12926,6 +12943,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||bursa.conxxx.pro^
 ||burstnet.com^
 ||burstyflavia.com^
+||burtuvozbmi.in^
 ||bushesbag.com^
 ||bushhammer01.top^
 ||bushierknorria.com^
@@ -12951,7 +12969,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||butyrhopers.com^
 ||buvuwqbhfsmzf.site^
 ||buxineprocess.cyou^
-||buy-banner.com^$third-party
 ||buy.sina.com.tw/js/sina_popup.php
 ||buy404s.com^
 ||buyadvupfor24.com^
@@ -13203,6 +13220,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||caikuu.com/ckimages/*_gg
 ||caikuu.com/ckimages/*_zg
 ||caixin.com/s?z=
+||cajolergenesis.click^
 ||cakeagenda.com^
 ||cakesdrum.com^
 ||cakesinventory.com^
@@ -13250,11 +13268,11 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||camliveshow.xyz^
 ||cammpaign.com^
 ||camonster.io^$domain=hardgif.com
-||camp.fastcompany.com/ash.js
 ||camp.inc.com^
 ||campaign.brandseven.com/get^$third-party
 ||campaigns.williamhill.com^
 ||campalbattel.click^
+||campaltrumeau.cyou^
 ||campfirecroutondecorator.com^
 ||camph.org^
 ||campingfinishvow.com^
@@ -13284,6 +13302,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||canellecrazy.com^
 ||canimgs.com/images/
 ||cank9.site^
+||cankrectrix.cyou^
 ||canliopenest.rest^
 ||cannarelived.com^
 ||cannonborough.com^
@@ -13332,7 +13351,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||car.qcmrjx.com^
 ||caraganaarborescenspendula.com^
 ||carapussq.cyou^
-||carbonads.com^
+||carbonads.com^$third-party
 ||carbonads.net^
 ||carbonatix.com^$third-party
 ||carbonfeverthink.com^
@@ -13346,6 +13365,8 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cardwriggle.cyou^
 ||care.advancedscare.com^
 ||carefulbasket.com^
+||carefulcoffee.info^
+||carefulcoffee.org^
 ||carefuldolls.com^
 ||carefultiger.com^
 ||carettareagent.com^
@@ -13400,8 +13421,10 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cash4members.com^
 ||cashcharming.com^
 ||cashcinemaunbiased.com^
+||casherwilling.cyou^
 ||cashgzb.com^
 ||cashlayer.com^
+||cashnamlwivte.space^
 ||cashprom.ru^
 ||casino-ad-mediation.me2zengame.com^
 ||casino.betsson.com^
@@ -13454,6 +13477,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||caxmaudwrrrjp.space^
 ||caxtongeneric.rest^
 ||cazdsrubmrcyi.online^
+||cazkxallxcrqa.space^
 ||cb.baidu.com^
 ||cb.com.cn/index/ad/
 ||cb07whvmx.com^
@@ -13466,6 +13490,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cbjk6j85d.com^
 ||cbjs.baidu.com^
 ||cbnpcekwcypza.space^
+||cboqcvadhrptj.website^
 ||cboufsrelp.com^
 ||cbqh4uqmzm.com^
 ||cbro.win^
@@ -13496,6 +13521,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ccjzuavqrh.com^
 ||cckwyashiro.cyou^
 ||cclqstceqvzja.space^
+||cclzdxkstjtej.site^
 ||ccmeng.com^$third-party
 ||ccmiocw.com^
 ||ccmoqobmauoqa.site^
@@ -13816,16 +13842,17 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ceragoicing.cyou^
 ||ceremonioustakeintoaccountcustomer.com^
 ||ceremony79.com^
-||ceresshoepac.cyou^
 ||cerineas.com^
 ||cerrivvskghhs.space^
 ||certainacorn.com^
 ||certainband.com^
 ||certaincactus.com^
+||certainchair.com^
 ||certainmoss.com^
 ||certainwing.com^
 ||certona.net^
 ||certycymeseither.cfd^
+||cerylsuscalque.cfd^
 ||ces2007.org^
 ||ceshi*.ink/s/*?_=$third-party
 ||cestonknobhippian.cyou^
@@ -13881,6 +13908,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cgqyhwchxghqe.site^
 ||cgrerbondpdbu.space^
 ||cguvwcnxsnpaa.online^
+||ch2vr9el6im32i9vzzyt.cfd^
 ||chabei1.com/js/didouble.js
 ||chabei1.com/js/double.js
 ||chablisjism.cfd^
@@ -13917,7 +13945,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||chaosmonitor.com^
 ||chaospace.fun/wp-content/uploads/*/%E6%A3%8B%E7%89%8C-
 ||chaospace.fun/wp-content/uploads/*/tg-
-||chapelhunchet.qpon^
 ||chaponrearing.com^
 ||characterlinguinisnarl.com^
 ||charaschainer.cyou^
@@ -14013,7 +14040,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||chexun.com/delivery?
 ||chexun.net/images/sales//cxgg/
 ||chfpgcbe.com^
-||chhencmmgwogk.space^
 ||chiackpeckage.cfd^
 ||chiamfxz.com^
 ||chickensstation.com^
@@ -14156,10 +14182,8 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||chzukqyxheldq.website^
 ||ci6e45w3ufnmuhjyxigh.cfd^
 ||cicdserver.com^
-||cicerupscrewlagers.qpon^
 ||cidb5rr2t.com^
 ||ciderfeast.com^
-||ciderscautery.com^
 ||cidersnanga.com^
 ||cidianwang.com/css/tj.
 ||cidianwang.com/js/left
@@ -14208,7 +14232,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ciyxsrdlcmnrg.site^
 ||cizegfgxpavpz.site^
 ||cizndceagtzcd.space^
-||cj.g572ccvb9y37oyvicov2pz.cfd^
 ||cj2550.com^
 ||cj81gcvm2.com^
 ||cj99fbulb4.com^
@@ -14224,7 +14247,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cjjjs.com/script/ad.js
 ||cjmrkbbc1i.com^
 ||cjn.cn^*/ad/
-||cjpgaszjnhhzh.space^
 ||cjrlsw.info^
 ||cjv8ccrg2jgp4jti3itgbm.cfd^
 ||cjvdfw.com^
@@ -14268,6 +14290,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||classic.39health.com^
 ||classicfern.com^
 ||classicnotebook.com^
+||classicraven.com^
 ||classroomlf.com^
 ||clb*.top/Public/static/js/common-v2.js
 ||clb.biz/Public/static/js/common-v2.js
@@ -14283,6 +14306,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cleaner.noxgroup.org/activity/ads/*
 ||cleanhaircut.com^
 ||cleanmediaads.com^
+||clear-vine.com^
 ||clearancejoinjavelin.com^
 ||cleargarden.me^
 ||clearonclick.com^
@@ -14432,6 +14456,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||clmbtech.com^
 ||clmmandkbvlto.space^
 ||cln.willyporn.com^
+||clnqcnqldrfts.site^
 ||clntxdnnzuifa.space^
 ||clo41zgrs.com^
 ||cloabobra.cyou^
@@ -14480,6 +14505,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cloudylinen.biz^
 ||cloyerpapaw.click^
 ||clprr.com^
+||clpymyzzyksaf.online^
 ||clrovzqeocsxxt.com^
 ||clrstm.com^
 ||cls.vrvm.com^
@@ -14543,6 +14569,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cncover.godamanga.online/ad/
 ||cndzys.com/huanlian/
 ||cnejpkmvsjvft.com^
+||cnekqtlkguglw.space^
 ||cnemishippen.com^
 ||cnenbnbbaycpg.space^
 ||cnfol.com/f=ud/Js/Ad
@@ -14621,11 +14648,13 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cobbinbakie.com^
 ||cobwebhauntedallot.com^
 ||coccidmiaows.com^
+||cochinvoided.cyou^
 ||cockiesbonnne.com^
 ||cockilyunwhite.com^
 ||cockingsultamseptate.cfd^
 ||cocklettherial.cyou^
 ||cockygoodness.com^
+||cocleaqueme.com^
 ||cocojen.cdn.bcebos.com^
 ||cocomanga.com/sw.js
 ||coconts.com^
@@ -14659,6 +14688,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cofflehexapla.com^
 ||coghgwfjheczk.space^
 ||cogidavitrite.cfd^
+||cogitohantles.com^
 ||cogmtqgzpyvyl.online^
 ||cognatesyringe.com^
 ||cognatiavernal.click^
@@ -14800,7 +14830,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||conditioncrush.com^
 ||conditioneavesdroppingbarter.com^
 ||condles-temark.com^
-||condorsfocsle.com^
 ||conductmassage.com^
 ||conduit-banners.com^
 ||conduit-services.com^
@@ -14999,6 +15028,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cosmosmountain.com^
 ||cosplaygalaxy.com^
 ||cosponsorgarnetmorphing.com^
+||costulasqrt.com^
 ||costumeoffers.com^
 ||costwinner.com^
 ||cot.nomarax.com^
@@ -15151,6 +15181,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cr9y8xbt.xyz^
 ||crabbychin.com^
 ||crackedsafe.com^
+||cracowemovereiders.cfd^
 ||crads.epicsports.com^
 ||craftessays.com^
 ||crafthenry.com^
@@ -15163,7 +15194,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||craniavestas.com^
 ||craniolgozzan.com^
 ||cranyerika.rest^
-||craretypobar.cyou^
 ||crashchance.com^
 ||crashpandas.com^
 ||cratecamera.com^
@@ -15177,6 +15207,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||crbck.link^
 ||crbeholdmildly.cfd^
 ||crblzhsaahdic.space^
+||crcdn.org^$image,domain=uiil.ink
 ||crdefault.link^
 ||crdefault1.com^
 ||crdroid.net/js/adblock-checker.min.js
@@ -15249,6 +15280,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cricketleaf.com^
 ||cricketlilac.com^
 ||cricketridge.me^
+||cricketrock.com^
 ||criesspiceclack.com^
 ||crimsonmeadow.com^
 ||crimsonserene.com^
@@ -15261,6 +15293,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||crispadvertising.com^
 ||cristochris.com^
 ||critchbludger.com^
+||criteo.com/delivery/retailmedia?
 ||criteo.com^
 ||criteo.net^
 ||critictruck.com^
@@ -15352,6 +15385,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cryptvalue.com^
 ||crystal-blocker.com^
 ||crystalboulevard.com^
+||crystalcovegems.org^
 ||crystalgrass.com^
 ||crzzbyrea5.com^
 ||cs.37see.com^$third-party
@@ -15425,6 +15459,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ctx.leadsforrecovery.com^
 ||ctx.matchads.net^
 ||ctzzirfslkvcv.website^
+||cu8lu879r6438rrmmkckx7.cfd^
 ||cu9epqwr6.com^
 ||cubchannel.com^
 ||cube.nlpcaptcha.in/index.php/cubes/getCubeBox/$domain=irctc.co.in
@@ -15519,7 +15554,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cutechin.com^
 ||cutescale.online^
 ||cutlasepulary.rest^
-||cutletyet.com^
 ||cutterbewilderedvile.com^
 ||cuttlefly.com/direct-info/
 ||cuttoosgringos.cyou^
@@ -15542,7 +15576,10 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cvpl9qbz6.com^
 ||cvpovse.com^
 ||cvs.com/*?q=get*ButterflyProducts
+||cvt-*.*.tech/*/_*.xml?cp.host=$domain=vidrame.pro
+||cvvivmlsjuqet.website^
 ||cvwrvpmsjlmhw.space^
+||cvxbpjpaijtsw.website^
 ||cvzqdaxlhyste.space^
 ||cvzysdsrgupor.website^
 ||cwchmb.com^
@@ -15561,6 +15598,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cxdcn9c.fjshxjs.cn^$third-party
 ||cxgfq.pinlue.com^
 ||cxhjeu8kbm3r75.rest^
+||cxilaixzczxkx.space^
 ||cxkgykxlbavds.space^
 ||cxmcgbaqjggai.online^
 ||cxmdqtzlcsdh.com^
@@ -15584,7 +15622,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cycyw.com/mf/
 ||cycyw.com/qdj/
 ||cydmiagrgipxu.space^
-||cyfrmlahj.com^
 ||cygnetskeyhole.cyou^
 ||cygnus.com^
 ||cyivtomkjckbf.online^
@@ -15592,7 +15629,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||cymenespicalrauraci.cyou^
 ||cymfjunafovza.space^
 ||cynem.xyz^
-||cynrroxyt.com^
 ||cyq8vqq9s.com^
 ||cyu6bl939o.com^
 ||cz16vlh0la.com^
@@ -15816,7 +15852,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||d2nrdy2pg3k168.cloudfront.net^
 ||d2ob6t3bgjo11t.cloudfront.net^
 ||d2ovgc4ipdt6us.cloudfront.net^
-||d2oy22m6xey08r.cloudfront.net^
 ||d2p3vqj5z5rdwv.cloudfront.net^
 ||d2pf0ys5xus6n.cloudfront.net^
 ||d2pfd8w05h.com^
@@ -15831,7 +15866,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||d2t3s3gh1l6poi.cloudfront.net^
 ||d2tc1zttji8e3a.cloudfront.net^
 ||d2tvgfsghnrkwb.cloudfront.net^
-||d2uap9jskdzp2.cloudfront.net^
 ||d2uhnetoehh304.cloudfront.net^
 ||d2un76zvb5mgzx.cloudfront.net^
 ||d2uu46itxfd65q.cloudfront.net^
@@ -15876,7 +15910,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||d3ea0dyj1ehgcr.cloudfront.net^
 ||d3eksfxlf7bv9h.cloudfront.net^
 ||d3eub2e21dc6h0.cloudfront.net^
-||d3evio1yid77jr.cloudfront.net^
 ||d3f1wcxz2rdrik.cloudfront.net^
 ||d3f4nuq5dskrej.cloudfront.net^
 ||d3flai6f7brtcx.cloudfront.net^
@@ -16187,7 +16220,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||dazzlingbonnet.biz^
 ||dazzlingbook.com^
 ||dba9ytko5p72r.cloudfront.net^
-||dbcsbfwaegztc.space^
 ||dbfu2bd09j3ln.cloudfront.net^
 ||dbgaming.com^$~third-party
 ||dbkyrqsuqnhrk.website^
@@ -16199,6 +16231,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||dbraulmat.com^
 ||dbrpevozgux5y.cloudfront.net^
 ||dbt6ga5v6d15f.cloudfront.net/slf^$domain=vikacg.com
+||dbtnjkealsstu.online^
 ||dbtyaxjpszqlo.site^
 ||dbvedren.com^
 ||dbw.cn/eap/js/db/dbwad_
@@ -16219,7 +16252,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||dcff90fa75.com^
 ||dcfxk68sp2.com^
 ||dcjgqlosvpdaiq.com^
-||dcjpnlusvdctk.space^
 ||dclsrv.com^
 ||dcnokhoxriblg.online^
 ||dcpgdj.icu^
@@ -16248,7 +16280,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ddgjjj.com^$third-party
 ||ddhwxwi6h.com^
 ||ddjzis.cn/sdk.min.js$third-party
-||ddkabndybzuze.online^
 ||ddlh1467paih3.cloudfront.net^
 ||ddmgpyjcbmhxt.online^
 ||ddnamegymnic.com^
@@ -16292,9 +16323,9 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||debonairdust.com^
 ||debonairtree.com^
 ||debonesglycic.click^
-||debridetweed.cyou^
 ||debugease.com/static/js/show.js
 ||debugszinced.rest^
+||debunkgloried.com^
 ||debutpoignantsudden.com^
 ||decansuspire.cfd^
 ||decatepooch.rest^
@@ -16359,7 +16390,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||degermmimosa.com^
 ||degreechariot.com^
 ||degreeenvy.com^
-||deguambittybarding.cfd^
 ||degustochroma.click^
 ||dehiscekmet.cyou^
 ||dehorsshochet.com^
@@ -16600,6 +16630,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||di2xlfgjbl0v7.cloudfront.net^
 ||di2y21.top/jian/jiansshu.js
 ||di7stero.com^
+||diacocametopae.cfd^
 ||diagnosisscript.com^
 ||diagramgrog.cyou^
 ||diagramjawlineunhappy.com^
@@ -16732,6 +16763,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||disagreeabledrop.com^
 ||disastrous-list.com^
 ||disbodyfashing.cfd^
+||discedebollen.click^
 ||dischargepermit.com^
 ||discopond.com^
 ||discount63.top^
@@ -16752,6 +16784,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||disgustingmad.com^
 ||dishfulpavetta.com^
 ||dishinglucilia.cfd^
+||dishoneststyle.com^
 ||dishwasher46.com^
 ||disintegratehesitate.com^
 ||diskaa.com^
@@ -16779,7 +16812,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||disqusads.com^
 ||disrootlesses.com^
 ||disruptive49.com^
-||dissatisfactionpublicity.com^
 ||dissolution06.com^
 ||distilltable.com^
 ||distorted-incident.com^
@@ -16824,7 +16856,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||djfbhwtkraukq.space^
 ||djgnqo9p1icyr.cloudfront.net^
 ||djhanucviqf.com^
-||djhvqumujikde.site^
 ||djicdn.com/uploads/ad_image_file/
 ||djkzfshfivapo.website^
 ||djmkvbxqfhzwq.online^
@@ -16835,6 +16866,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||djtifbpdu.com^
 ||djv99sxoqpv11.cloudfront.net^
 ||djvby0s5wa7p7.cloudfront.net^
+||djvmegmmpdgyk.website^
 ||djvvmjbqtdbbo.site^
 ||djx3um1my.com^
 ||djxh1.com^
@@ -16880,10 +16912,12 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||dlkoo.cc/down/copy
 ||dlkoo.com/down/$subdocument
 ||dlkoo.com/down/copy
+||dlnknmxtudoll.space^
 ||dlojjmuuesfrj.space^
 ||dlowktdzuxjcp.space^
 ||dlrioxg1637dk.cloudfront.net^
 ||dlsybe78o0.com^
+||dltawrvjtzizg.site^
 ||dluamgkgwpeks.site^
 ||dm*.yxlady.com^
 ||dm.21hubei.com^
@@ -16938,6 +16972,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||dmzj.com/js/m_BtmApp.js
 ||dmzj1.com/js/ad/
 ||dmzjmp.com^
+||dmztddoxovori.space^
 ||dn*.ixinwei.com^
 ||dn1pvim4v1.com^
 ||dn6rwwtxa647p.cloudfront.net^
@@ -16992,6 +17027,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||dogfight360.com/Usbeam/*_ad/
 ||dogfight360.com/Usbeam/yuelun_ad/
 ||dogfwtdcdltcd.online^
+||doggercantala.click^
 ||doggieruvulasenforth.cyou^
 ||doggieshome.com^
 ||dogt.xyz^
@@ -17149,6 +17185,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||dqeiwvlkvdqrdg.com^
 ||dqgrr623c.com^
 ||dqgxcjyrfawra.online^
+||dqimvatnwjboin.com^
 ||dqkmqfecjcjcm.site^
 ||dqliavnuuczxf.space^
 ||dqlnwrulga.com^
@@ -17178,6 +17215,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||dreamycanyon.com^
 ||drearyenchantment.com^
 ||dreckbonitoscueva.cfd^
+||dremymtjoihec.online^
 ||drenchvaire.cfd^
 ||dressedoutrageousrun.com^
 ||dressfatiguethrow.com^
@@ -17290,6 +17328,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||dsp.ali213.net^
 ||dsp.aparat.com^
 ||dsp.batmobil.net/ads-dsp^
+||dsp.branch.io^
 ||dsp.branchdsp.io^
 ||dsp.extvlabs.com^
 ||dsp.lenovo.com.cn^*&clientType=api|
@@ -17342,6 +17381,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||dtcggx.com^
 ||dtdjhb.icu^
 ||dtdwizneu.com^
+||dtegsqlucqvva.online^
 ||dtekalfvmsghv.online^
 ||dtepaxbmu.in^
 ||dtibtnekorzoy.site^
@@ -17364,6 +17404,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||dtucndqmxbitf.online^
 ||dtuqzwvfgiphe.online^
 ||dtv5ske218f44.cloudfront.net^
+||dtwuyndixbudf.site^
 ||dtyry4ejybx0.cloudfront.net^
 ||dtyvtj.com^
 ||dtzcispammqnd.online^
@@ -17571,6 +17612,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||e2fpulacx.com^
 ||e2icbtrs1g.com^
 ||e2us4880k.com^
+||e39023260f.com^
 ||e3eb4eq0v.com^
 ||e3hxc6v45tgx9i1o.cfd^
 ||e3j60qqdk.com^
@@ -17959,6 +18001,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||elatinerudesttryptic.cfd^
 ||elatorklanism.com^
 ||elaydark.com^
+||elbbpqdwh2.com^
 ||elcajathelion.cyou^
 ||elclaq.icu^
 ||elderly-craft.com^
@@ -17991,6 +18034,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||elihucyprus.com^
 ||eliwitensirg.net^
 ||elkunbalanceunfounded.com^
+||ellcushingtissues.cfd^
 ||elliptical-airline.com^
 ||ellipticaltrack.com^
 ||ellkjurzvzfti.online^
@@ -18023,6 +18067,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||embedslubbers.cyou^
 ||embedx.name^
 ||embellishedmeadow.com^
+||ember-static.xyz^
 ||emberwhisper.com^
 ||embofjpks.com^
 ||embracerepine.click^
@@ -18084,6 +18129,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||encouragingjawsordinarily.com^
 ||encouragingthread.com^
 ||encratykenelm.com^
+||encreelhoagie.rest^
 ||encrummage.click^
 ||encrwgzuzdzni.space^
 ||encyclopediaskilled.com^
@@ -18136,7 +18182,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||enmvagnhdfann.online^
 ||enmvvyoxasqbk.site^
 ||ennerveflorianyuh.cyou^
-||enolizekiedifform.cyou^
 ||enormousearth.com^
 ||enormousfoot.com^
 ||enosiststrakes.com^
@@ -18177,7 +18222,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||enviousshape.com^
 ||enviousthread.com^
 ||envision75.com^
-||envvxffzamteq.space^
 ||enwidenchaksi.rest^
 ||enwsztvggihng.online^
 ||enwwlcrxi.com^
@@ -18214,11 +18258,10 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||epicgameads.com^
 ||epicoldschool.com^
 ||epicswimming.com^
-||epidemicfaithlesscoats.com^
 ||epidermispushupvariable.com^
 ||epigeumexpone.click^
-||epimersdiscos.com^
 ||epistlegemul.com^
+||epitaphzoner.com^
 ||epizoanvick.rest^
 ||epkxaxxrzmutq.website^
 ||epnllezkjgpif.website^
@@ -18244,6 +18287,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||eqlhb8m42q.com^
 ||eqmchbiqeezwa.site^
 ||eqnotxuqkusml.online^
+||eqnylgdftigke.website^
 ||eqojdtfdfbtie.site^
 ||eqqpwtxhbatra.site^
 ||eqtcbuwkycgqq.online^
@@ -18254,6 +18298,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||equiaxetunings.cfd^
 ||equidistant19.com^
 ||equirekeither.xyz^
+||equitesnonpluspuny.cfd^
 ||equityshinnerseisers.cfd^
 ||eqvljuzjtmgcat.com^
 ||eqwyym.com/js/dom.js$third-party
@@ -18277,7 +18322,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ergadx.com^
 ||ergeapp.com^$third-party
 ||erianswarmysyruped.cfd^
-||ericaseugeniebeefalo.cyou^
 ||erionoxcintene.com^
 ||erjw7px373983fgovelfjpnnnu6.cfd^
 ||erkebopmeaner.cyou^
@@ -18432,7 +18476,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||evicdfiftovcs.space^
 ||evidence20.com^
 ||evilexchanged.com^
-||evmxvermhmljo.website^
 ||evnqhsxsrhz.com^
 ||evolutionadv.it^
 ||evomitlettuce.cfd^
@@ -18440,7 +18483,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||evrmwlh0dl.com^
 ||evwiismsmecdr.online^
 ||evycvuy.icu^
-||evzonebesague.qpon^
 ||ew0ctzt3vd.com^
 ||ewaxekpshwrid.space^
 ||ewayiwmvpovzm.space^
@@ -18449,6 +18491,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||eweconciliate.com^
 ||ewefbeu.cn^$~third-party
 ||ewekeoqn.com^
+||ewerymews.click^
 ||ewesmedia.com^
 ||eweszlrjysczx.site^
 ||ewftroiauuftd.site^
@@ -18474,6 +18517,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||excavajo69.gimmeporn.xyz^
 ||excavatenearbywand.com^
 ||excelhome.net/js/banner-
+||excellentankle.com^
 ||excellentbadge.pro^
 ||excellentbrass.com^
 ||excellentpartialarm.com^
@@ -18491,7 +18535,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||exclkplat.com^
 ||exclplatmain.com^
 ||exclusivebrass.com^
-||excuseduchess.com^
 ||excuseschewerspokers.cfd^
 ||exdynsrv.com^
 ||exe*.spankbang.com^$xmlhttprequest
@@ -18521,6 +18564,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||exosrv.com^
 ||exoticads.com^
 ||expandbambuk.com^
+||expandcuttoo.com^
 ||expansioneggnog.com^
 ||expapi.pureapk.com/$third-party
 ||expdirclk.com^
@@ -18608,6 +18652,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ezgo.advancedtech.com^
 ||ezgtycwqghmnk.space^
 ||ezmob.com^
+||ezoizwefuhejw.website^
 ||ezojs.com/beardeddragon/
 ||ezojs.com/ezoic/
 ||ezojs.com^
@@ -18681,7 +18726,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fabulousclover.com^
 ||fabulouskoala.com^
 ||fabysuhilisegy.com^
-||facebaroviger.cyou^
 ||facebook-ads.hara.vn^
 ||facebook.com/ads/ig_redirect/$domain=instagram.com
 ||facebook.com/ajax/bnzai*__comet_req=
@@ -18689,6 +18733,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||facebook.com/v2.6/plugins/video.$domain=storm.mg
 ||faceporn.com^
 ||facesnotebook.com^
+||faceupengr.click^
 ||faciendorchidsrelose.cyou^
 ||faciliatemate.com^
 ||facilitatebreakfast.com^
@@ -18713,6 +18758,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||faillouvre.com^
 ||fainaidea.com/wp-content/uploads/*/*?ver=$script,stylesheet,domain=fainaidea.com
 ||faintestlogic.com^
+||fairalley.biz^
 ||fairfeeling.com^
 ||fairiesbranch.com^
 ||fairtop.in/template/js/fdetect.js
@@ -18737,6 +18783,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||faloo.com/ou/site/
 ||falseframe.com^
 ||falsehood67.top^
+||falselytrotty.com^
 ||falsesight.com^
 ||falsifyprobable.com^
 ||falutineaglet.com^
@@ -18790,6 +18837,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fargwyn.com^
 ||farm-cn.plista.com^
 ||farmergoldfish.com^
+||faroffdilling.com^
 ||farshake.com^
 ||farsnails.com^
 ||farsroid.com/wp-content/uploads/farsroid-ads-
@@ -18849,10 +18897,10 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fbmwheiqbhcat.online^
 ||fbnerumrpwobt.space^
 ||fbnvcajhsrjvf.website^
-||fbojksrucqczm.space^
 ||fbolloiwd.com^
 ||fbpqqxhfnryaf.website^
 ||fbpqvs.com^
+||fbqssastwcyjg.website^
 ||fbraaphra.com^
 ||fbtacriikh.com^
 ||fbtntwevnfq.com/*/android.apk?$~third-party
@@ -18867,6 +18915,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fc2.com/video/js/u/sp/hdr/
 ||fc2.com/video/js_smartphone_new/out/
 ||fcbdpock.icu^
+||fccinteractive.com^
 ||fcgtrj.com^
 ||fckhwsfvgsebk.website^
 ||fclvqcvpcxho.com^
@@ -18948,7 +18997,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fenacheaverage.com^
 ||fencesync.com^
 ||fencingnora.click^
-||fennishincide.cfd^
 ||fenoofaussut.net^
 ||fenskemplethetic.cyou^
 ||fentpsyllid.com^
@@ -18963,6 +19011,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fermeryherbous.com^
 ||fermeryinarkrecooks.cfd^
 ||fermionretruearcella.cyou^
+||fernflavius.cyou^
 ||fernthunder.com^
 ||fernzenith.com^
 ||ferocitycandour.com^
@@ -19066,6 +19115,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||filasseplewgh.click^
 ||filateaevialucanid.cyou^
 ||fildneuusuxzbz.com^
+||file.galpic.xyz/axfile/*.gif$domain=ggbases.com
 ||file.iporngay.com^
 ||filecrypt.*/js/ddownload.js
 ||fileh.xyz^
@@ -19119,6 +19169,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||filter.9versemedia.com^
 ||filter.a1.0network.com^
 ||filter.acedigitalads.com^
+||filter.adexone.com^
 ||filter.adexpressmarketing.com^
 ||filter.adoptimix.com^
 ||filter.adquint.com^
@@ -19204,7 +19255,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||finnacknearby.com^
 ||finreporter.net^
 ||fipjmbp8j2l9lf9he8e6y9oukzfg.cfd^
-||fiplvmuzlzprr.space^
 ||fircokqe.com^
 ||firebaseio.com/promo_view.json
 ||firecatfilms.com^
@@ -19267,6 +19317,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fjlmcp.bajielm.com^$third-party
 ||fjlqqc.com/common/api/v1.0/slot-code/
 ||fjmaalxcsfezd.website^
+||fjnewmaqhadha.online^
 ||fjordsand.com^
 ||fjpogwydtytde.space^
 ||fjpopxgyfrlxvc.com^
@@ -19278,7 +19329,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fk0hwmdoh.com^
 ||fk8k4t55e.com^
 ||fkbpaqgoljrbn.website^
-||fkdeavpxkjuoa.space^
 ||fkdovjagjrvhp.space^
 ||fketrypw.in^
 ||fkf5.com/public/js/static.js
@@ -19294,7 +19344,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||flairads.com^
 ||flairadscpc.com^
 ||flakyfeast.com^
-||flakylingas.cfd^
 ||flameshell.com^
 ||flameuncle.com^
 ||flapperexhedra.rest^
@@ -19371,7 +19420,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||flushingbeast.com^
 ||flushpersist.com^
 ||flutteringfireman.com^
-||fluvialuni.com^
 ||fluxads.com^
 ||flv2mp3.by/get-rtb-url
 ||flvto.biz/get-rtb-url
@@ -19407,6 +19455,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fngwgeoydoyvu.space^
 ||fnjyke44je42x892o7wy2lgxg8.cfd^
 ||fnlahamwmqvzj.space^
+||fnqgnklixaojr.website^
 ||fnqinqimbueqv.site^
 ||fnrvva9u4z.com^
 ||fnrx51ueo.com^
@@ -19458,10 +19507,10 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||foqtqtpkyy.com^
 ||for-j.com^
 ||forabodiesonly.com/mopar/sidebarbanners/
+||foramrussian.cyou^
 ||forbearfungoid.cyou^
 ||forbesresistread.com^
 ||forbidcrenels.com^
-||forbroken.com^
 ||forcefulbeginning.com^
 ||forearmthrobjanuary.com^
 ||forebowvincula.click^
@@ -19483,7 +19532,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||forhaleposiedlobale.cyou^
 ||forintsisseis.cyou^
 ||forleitkrubis.click^
-||formafore.com^
 ||formatncdingco.org^
 ||formelamulae.com^
 ||formicbine.com^
@@ -19511,6 +19559,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fourier.alibaba.com^
 ||fourlevelsgame.com^
 ||fourpawsahead.com^
+||fourthcheesy.com^
 ||fourthdistributeexpecting.com^
 ||fourwhenstatistics.com^
 ||fovrnbrrmdenc.online^
@@ -19521,6 +19570,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||foxwvfkyfhwjp.com^
 ||foxydoored.rest^
 ||foyerspolaxis.rest^
+||foygxqssabtjs.website^
 ||fozekikikiminu.com^
 ||fp.nanrenwo.net^
 ||fp0ao2bav.com^
@@ -19538,6 +19588,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fpdisplay.com/upload/n_ad/
 ||fpgedsewst.com^
 ||fpgxyjv3h.com^
+||fpiizbxejagwk.site^
 ||fpiojnqa.in^
 ||fpjsfkktueiwt.online^
 ||fplxwidbwpfd.com^
@@ -19661,7 +19712,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||frlrtvnmanlbf.online^
 ||froecagilyerects.cyou^
 ||frogator.com^
-||frogmanaxile.cyou^
 ||frogsfinds.com^
 ||fromjoytohappiness.com^
 ||frontend.vh.yandex.ru/player/*&adConfig=$domain=mentoday.ru
@@ -19845,6 +19895,8 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fwlkegiqfn.icu^
 ||fwlkokvvkx.icu^
 ||fwmrm.net^
+||fwovjoomvhbpf.website^
+||fwrwgyunuyjyb.online^
 ||fwsir.com/static/cpt/
 ||fwslpa9ks.com^
 ||fwtrck.com^
@@ -19897,6 +19949,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||fzjwjndmrsger.website^
 ||fzlol.com/images/$script
 ||fzmovies.live/promotion.$domain=tvseries.in
+||fzodghiaakwth.com^
 ||fzogzt.gadventures.co.uk^
 ||fzokunbkvomrj.space^
 ||fzoypgornqpef.online^
@@ -19943,7 +19996,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||g4gm7kf.tvnwoj7ji9f5qe8v3bcl.cfd^
 ||g4p6b0.k3rv9.com^
 ||g4z8712756.com^
-||g572ccvb9y37oyvicov2pz.cfd^
 ||g5xu1dslr6.com^
 ||g64njjhyh.com^
 ||g66ryy88z.com^
@@ -19980,6 +20032,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||gadssystems.com^
 ||gaffersarieskillock.cfd^
 ||gaffprismed.com^
+||gafglmrhuwikh.website^
 ||gafsjogoxeepk.online^
 ||gaftjapfuoojr.website^
 ||gafwqszdvapoq.site^
@@ -20008,7 +20061,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||gamaibids.com^
 ||gambadudman.com^
 ||gambar123.com^
-||gambianungone.com^
 ||gamcore.com/ajax/abc?
 ||gamcore.com/z0mb24.js
 ||gamdom.com/?utm_source=
@@ -20097,6 +20149,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||garglingably.com^
 ||garmentclimbinghotel.com^
 ||garotas.info^
+||garretebonylosing.com^
 ||garudakrakatau.com^
 ||gasaq.com/public/flash/
 ||gaseityorchid.com^
@@ -20116,7 +20169,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||gaudyairplane.com^
 ||gaugesdirhem.com^
 ||gauppqextqqnf.space^
-||gauserine.qpon^
 ||gausspinedabduct.cfd^
 ||gauvaiho.net^
 ||gaxzzsjvrwidx.space^
@@ -20139,6 +20191,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||gayxnow.com/static/js/vxg-fapcash.
 ||gayxnow.com/static/js/vxg-relais.js
 ||gayxnow.com/static/js/vxg-socle.js
+||gazettepoulet.com^
 ||gazingunmixedwharves.cfd^
 ||gb0143odqh.com^
 ||gb1aff.com^
@@ -20229,6 +20282,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||geicdowress.com^
 ||gelatiaeupnoea.rest^
 ||gelbooru.com/extras/
+||gelor.xyz^
 ||geloxptsfekia.website^
 ||gelscrower.com^
 ||gemcandock.com^
@@ -20319,7 +20373,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||gfesbjnadvxrb.online^
 ||gfgayfvin.com^
 ||gfh9j4wyub.com^
-||gfiobicsiwurg.space^
 ||gflcwpopuesjr.website^
 ||gfnulonelb.com^
 ||gfokhoolbkhu.in^
@@ -20363,6 +20416,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ggai12240cp.com^
 ||ggai12241cp.com^
 ||ggai12250cp.com^
+||ggbimicpnickm.site^
 ||ggbond.peaksite.tech^
 ||ggcode.2345.com^
 ||ggdm1.nhaidu.net^
@@ -20396,6 +20450,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ghghgf.51dongshi.com^
 ||ghghgf.xuexiwa.com^
 ||ghhtmtvrmwhkj.site^
+||ghiscausae.com^
 ||ghjie.com/JS/youcegg.js
 ||ghjie.com/images/2012/images/bg
 ||ghjlpclugjg.com^
@@ -20464,6 +20519,8 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||girigirilove.com^*/appConfigData?key=adver_
 ||giriieucbglvi.website^
 ||girlgaminghq.org/iframe/*?iframe&xapp=*&ag_custom_domain$third-party
+||girls-games.org/bnr/
+||girlstv.org^
 ||girnalnemean.com^
 ||gitads.dev^
 ||gitcrumbs.com^
@@ -20504,6 +20561,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||gla3sr9r1m.com^
 ||glacier32.com^
 ||glacier48.top^
+||gladeriver.pro^
 ||gladglen.com^
 ||gladysway.com^
 ||glairedsubfile.com^
@@ -20550,6 +20608,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||globaladv.net^
 ||globalpromo.az/placements.js$domain=baku.ws
 ||globalsellingads.com^
+||globalsun.io^$third-party
 ||globeofnews.com^
 ||globlemath.com^
 ||globwo.online^
@@ -20594,6 +20653,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||gmbuluo.net/js/
 ||gmbzzbmqjeitv.website^
 ||gmcrxnkdru.com^
+||gmfjgrsfstbfb.space^
 ||gmkmfydcbuugo.space^
 ||gml-grp.com^
 ||gmmads.com^
@@ -20675,6 +20735,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||go.tmrjmp.com^
 ||go.toplineads.com^
 ||go.tpok.lol^
+||go.trvdp.com^$domain=~canaltech.com.br|~ig.com.br|~monitordomercado.com.br|~noataque.com.br|~oantagonista.com.br|~olhardigital.com.br|~omelete.com.br
 ||go.ukrleads.com^
 ||go.vrvm.com^
 ||go.xhamsterlive.com/api/models$third-party
@@ -20899,6 +20960,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||gp.zaiyunli.cn^
 ||gp123.cc/20*ad/
 ||gp2mi428s.com^
+||gp3p62y644.com^
 ||gpcasla.org^
 ||gpfwx.cn^
 ||gprcdaqrtgmxj.space^
@@ -20978,6 +21040,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||great.xxxbanglavideo.com^
 ||great12.org^
 ||greatandhra.com/wp-content/plugins/sortd-homepage-promo/
+||greatchime.mobi^
 ||greatdexchange.com^
 ||greatkitten.biz^
 ||greatlifebargains2024.com^
@@ -21120,7 +21183,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||gtczuaoahvmdb.online^
 ||gter.net/index.html?c=foot_js&type=footer.js
 ||gtethuui.com^
-||gthyh6v842zvoxvnk1lpff8y8en2jx4t.cfd^
 ||gtimg.cn/mediastyle/event/20160306_music_live/img/skd.jpg
 ||gtimg.cn/music/photo_new/T053XD001001BZyX50UcRRk.
 ||gtimg.com/201*/dsp/
@@ -21319,6 +21381,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||guyotcalmer.com^
 ||guzbespot.com^
 ||gv0a0qcb0e.com^
+||gv0c5bmz8u.com^
 ||gv86.com/scripts/analytics.js
 ||gv86.com/scripts/web.js
 ||gvbekpgazjwy.com^
@@ -21377,7 +21440,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||gymelwilliplasmin.cfd^
 ||gyoqnunyfy.com^
 ||gyqifa.com^$third-party
-||gyratedgigglevictrix.qpon^
 ||gyrebagpipe.com^
 ||gyujvfdlqrdrp.site^
 ||gyuuvlmurweaj.online^
@@ -21455,7 +21517,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||habenabray.cfd^
 ||haberdasherycorpse.com^
 ||habitualhumor.com^
-||habitussemilog.cfd^
+||habzrfabrlscm.online^
 ||hackeempangara.com^
 ||hackhome.com/js/*top.js
 ||hackhome.com/js/bhref.js
@@ -21507,7 +21569,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||halvedsheds.click^
 ||halxkyhulju.in^
 ||hamalnarrowfinnier.cyou^
-||hameltnoummos.com^
 ||hamiticquinspasms.cyou^
 ||hammerhearing.com^
 ||hammingpannam.rest^
@@ -21758,6 +21819,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||heartilyscales.com^
 ||heartyquit.com^
 ||heateradvisoraplenty.com^
+||heatherocean.info^
 ||heauty-viesected.com^
 ||heavenfull.com^
 ||heavengabbykatcina.cyou^
@@ -21900,6 +21962,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hg3.n5ilur6lljrufzbjgxvwhjrqgtc.cyou^
 ||hgads.com^
 ||hgbn.rocks^
+||hglfosmejbbag.website^
 ||hgqxhkinsvf.com^
 ||hgruknobpq.com^
 ||hgyouxi.com/data/hgyouxiad/
@@ -21910,6 +21973,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hh0vv1yh7i.com^
 ||hh788.com^
 ||hhaedafcq.com^
+||hhanchrcnftig.site^
 ||hhba0*kdh.com^$script,third-party,xmlhttprequest
 ||hhba03201kdh.com^
 ||hhba03210kdh.com^
@@ -21918,6 +21982,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hhba03230kdh.com^
 ||hhbypdoecp.com^
 ||hhdkpazgtsruc.website^
+||hhdqvgiiwjadu.space^
 ||hhgavvleilgs.com^
 ||hhghxxsaabbnc.space^
 ||hhgkfrhlt.com^
@@ -21997,6 +22062,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hikzganxmengr.space^
 ||hilariouszinc.com^
 ||hilledrechose.cfd^
+||hilloedcardecu.com^
 ||hilltopads.com^
 ||hilltopads.net^
 ||hillxdytvszyx.online^
@@ -22068,6 +22134,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hlfzxeuezujhf.space^
 ||hlggpgruglizv.website^
 ||hlgmrrzoeayw.com^
+||hlinit.com^
 ||hlldhqbexrphm.site^
 ||hllzhsqburw.com^
 ||hlmdrcrnmnqow.online^
@@ -22110,16 +22177,19 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hncotgjzlxzze.website^
 ||hndytrpbsxput.site^
 ||hnert.okmwfq.xyz^
+||hnfhabdkijkqo.site^
 ||hnlghkmp.icu^
 ||hnotcyv.com^
 ||hnr.dodhvug.cn^
 ||hnrgmc.com^
 ||hnrte.ghkmoert.xyz^
 ||hnveehmeh.com^
+||hnwighhahhwku.website^
 ||hnwmuxeviifiz.space^
 ||hnyishidengbao.com^$third-party
 ||hoamt60fa.com^
 ||hoasttamiseleonist.cfd^
+||hobbledcorvine.rest^
 ||hobblyczars.cfd^
 ||hobres.xyz^
 ||hocgeese.com^
@@ -22138,6 +22208,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hogginsplateau.com^
 ||hoghidejacusatine.cyou^
 ||hogpenmoorhen.com^
+||hogwcsryawaye.online^
 ||hohlqhbpryedw.space^
 ||hohmanrtit.com^
 ||hoickpinyons.com^
@@ -22157,7 +22228,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||holmesmind.com^
 ||holmiumsedatecaplets.cfd^
 ||holsteracool.com^
-||holuagency.top^
 ||holxlriacffphq.com^
 ||home-xxx-videos.com/snowy-
 ||home.giddyreport.com^
@@ -22212,7 +22282,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hopgp.com^
 ||hoppledcpus.com^
 ||hoptopboy.com^
-||hordesfrappe.cfd^
 ||hordinginfidel.rest^
 ||horizontallypolluteembroider.com^
 ||horizontallyresearchpolar.com^
@@ -22232,7 +22301,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||host57k.cfd^
 ||hostadsmarkets.com^
 ||hostave4.net^
-||hosthentai.xyz/todo/ad/
 ||hosthentai.xyz^
 ||hostingcloud.racing^
 ||hostmaster.brandnewapp.pro^
@@ -22302,6 +22370,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hps93z2u.xyz^
 ||hpsbiffdokrzo.online^
 ||hpslzsfai.com^
+||hpvuorwkebgdf.website^
 ||hpxcdn.com^
 ||hpyjmp.com^
 ||hpyrdr.com^
@@ -22311,6 +22380,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hqdoor.com/Web/
 ||hqeiwwnkce.icu^
 ||hqfhspz.com^
+||hqhvvaymh.com^
 ||hqlbegmqxxzik.com^
 ||hqmediago.com^$media,domain=xfree.com
 ||hqo0k12qs.com^
@@ -22334,6 +22404,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hrxphjcj.icu^
 ||hrxwfp.icu^
 ||hryaavcnugcpp.site^
+||hrzn-nxt.com^$third-party
 ||hs.178yc.com^
 ||hs.cnfol.com/Cm/Imgs/Load.gif
 ||hsadspixel.net^
@@ -22348,6 +22419,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hstjjg.com/show/$script
 ||hstvlfnnrjgll.space^
 ||hsvtdj.top^
+||hsvujqpzykstr.site^
 ||hsvwvr.icu^
 ||hswxsatk7x.com^
 ||hsyipos.com/template/mxone/html_tplmx/vod/*.gif
@@ -22549,6 +22621,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hybridburst.com^
 ||hydraconcept.com^
 ||hydrocarbon77.top^
+||hydromesweetly.cfd^
 ||hydrousmurasoaty.cyou^
 ||hyenadata.com^
 ||hygeistmowhawk.com^
@@ -22589,14 +22662,17 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||hziridqp.com^
 ||hzjtbzoxkzffd.space^
 ||hzk6.fun^
-||hzmogejppupou.space^
 ||hznqeqcxqbanh.website^
 ||hznzcn.com/moban/youxiajiao.js
+||hzoebyponmdwz.space^
+||hzpghqkvzrenc.online^
+||hzqdgoussuofm.site^
 ||hzqyculacmrpi.site^
 ||hzr0dm28m17c.com^
 ||hztrfbokggvlle.com^
 ||hzvlnrfnndonf.site^
 ||hzvnt399h7.com^
+||hzvskzyyamjmz.online^
 ||hzyolohcz6.com^
 ||i-gamer.net/promo_
 ||i-gamer.net^$domain=cartoonmad.com
@@ -22709,6 +22785,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||iavszerhxigkh.space^
 ||iawvsjimqcokw.online^
 ||iaxjbojcvpxkfd.com^
+||iayphicnogizu.space^
 ||ib5s02kbxy.com^
 ||ib9hmq125v.com^
 ||ibanagwhid.rest^
@@ -22770,7 +22847,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||icorp.ro^$third-party
 ||icorpado.start-up.ro^
 ||icpiqjeohymkf.space^
-||icsocthifkbge.online^
 ||icubeswire.co^
 ||icws.jb51.net/good/arc2019.js
 ||icyads.com^
@@ -22785,6 +22861,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||idcot.com^
 ||iddirhvqkjzyh.site^
 ||idealistic-bath.com^
+||idealistic-revenue.com^
 ||idealmedia.io^
 ||idelwxnqptpju.online^
 ||ideng.com^$third-party
@@ -22876,6 +22953,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||igarasatchelrutic.cfd^
 ||igaworks.com/AdPOPcorn/
 ||igbzdceraoqme.space^
+||igg-games.*/maven/
 ||igg-games.com/sw.js
 ||iggclodyvnnjq.space^
 ||ighogaish.com^
@@ -22913,6 +22991,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||iiilab.com/sponsor
 ||iijbombwncqrx.space^
 ||iijmzmmzrelcdj.com^
+||iilgddnfactsv.site^
 ||iionads.com^
 ||iipctipvfrvqc.space^
 ||iipvhcvoajpch.com^
@@ -23081,7 +23160,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||imglnkx.com/*/*_banner*.gif
 ||imgmega.com/i/*.gif$domain=18avtube.com|mm-cg.com
 ||imgoss820.top^
-||imgpv.com/*.html?v=$subdocument,domain=imgpv.com
 ||imgroom.net/images/*.gif
 ||imgs.cc/images/ad_
 ||imgs.cc/img/8Pl6FJY.gif
@@ -23413,6 +23491,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||invalidation93.com^
 ||inventorycache.com^$~xmlhttprequest
 ||inventtango.com^
+||invest-tracing.com/banners/
 ||investalepregnancy.com^
 ||investigationsuperbprone.com^
 ||investing.com/jp.php
@@ -23429,7 +23508,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||inwardsscamped.click^
 ||inwithnonplus.cfd^
 ||inyofzebtuavx.space^
-||inyourpocket.co.uk^$third-party
 ||inyxxkpjibhyh.com^
 ||inzy3qq8q.com^
 ||io.fapnow.xxx^
@@ -23508,6 +23586,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||irisrainstorm.com^
 ||irjkexxnzhckb.site^
 ||irnuo.cloud9adventures.com^
+||irodwfsrkecot.online^
 ||ironedbaloounfitly.cfd^
 ||ironelagettakinsen.cfd^
 ||ironrainstorm.me^
@@ -23629,17 +23708,17 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||itxueyuan.com^*.mp4
 ||itxzlhijfcenxejclcaj.top^
 ||itzoqbrqnsbix.com^
+||iuahmwfqgfyid.space^
 ||iuaxqqpzqkpvz.space^
-||iucwyrvskyyvn.space^
 ||iudlbapcyxrhp.website^
 ||iuizeepvkmqlt.site^
 ||iukropsbnb.com^
-||iukscjnyfplhp.site^
 ||iuncrcsimshlk.site^
 ||iunikbinqlwjp.website^
 ||iupian.com/mstyle/js/topinfo.js
 ||iuwtsworgzl.com^
 ||iuxrssmctvyft.space^
+||iuxzyqcwdzbdx.website^
 ||iv6xaoopvq.com^
 ||ivcfsi3dr0.com^
 ||ivcsmrt.com^
@@ -23663,6 +23742,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||iwarship.net/wowsdb/static/img/banner.png
 ||iwbpinmekxiga.online^
 ||iwgmhjofkarqq.website^
+||iwhdxopdaqowh.online^
 ||iwisalgoman.com^
 ||iwkmyftxsvqyf.online^
 ||iwoihuemn.com^
@@ -23688,6 +23768,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||iyfnz.com^
 ||iyfnzgb.com^
 ||iyhaatedew.com^
+||iyiitjnhntnvcl.com^
 ||iyingdi.com/goood?
 ||iyinghua.io/bar/
 ||iylmhxsetacid.space^
@@ -23769,9 +23850,11 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||jadxs.org/themes/*/js/test.js
 ||jailbulb.com^
 ||jaimbai2b1.com^
+||jainisttarns.cyou^
 ||jakxs.net/themes/jieqi/wap/js/*fix
 ||jakxs.net/themes/jieqi/wap/js/test.js
 ||jaljahmuqe.com^
+||jamanetwork.com/AMA/AdTag
 ||jambojar.com^
 ||jameltipoazul.study^
 ||jamexport.com^
@@ -23830,9 +23913,9 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||javporn.best/asset/default/player/plugins/vast-*.js
 ||javpwyyvcoorg.website^
 ||javvso.newone-shop.com^
+||javxtgkbxteye.website^
 ||javxxx.me/wp-content/themes/spacex/assets/js/funx.js
 ||javyvkzwwsf.com^
-||jawchee.cyou^
 ||jaya9.app/?af=
 ||jaya9bangla.com/?af=
 ||jayeshjailorsmailer.cfd^
@@ -23968,7 +24051,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||jhpqntyyeezpds.com^
 ||jhpt4yvqu4.com^
 ||jhsbawcutdtc.com^
-||jhuqoqpfxpnay.site^
+||jhynuyazdirph.website^
 ||jia.com/js/common/article_home_adv.js
 ||jia183d6v.com^
 ||jialingmm.net/dm/tj.js
@@ -24004,6 +24087,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||jievf.cn^
 ||jiexi.zuixindy.top^$third-party
 ||jifflebreasts.com^
+||jifhntjtfvhvh.online^
 ||jiglkxgen.com^
 ||jigsawlucky.com^
 ||jigsawnportly.rest^
@@ -24098,6 +24182,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||jkkupsyxzxpu.com^
 ||jkocuhxama.in^
 ||jkpzthxjt.com^
+||jksgtxaxrcwxs.space^
 ||jkuaxpogro.in^
 ||jkwctrvfhrgdp.space^
 ||jkx1w6el24tb2fbccq2tz8ltehc4j8.cfd^
@@ -24160,13 +24245,13 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||joinpropeller.com^
 ||joint-club.com^
 ||joklzbyxvwxec.space^
+||jollyjacket.pro^
 ||jollypine.biz^
 ||jollyspring.com^
 ||jonasfrozepyjamas.com^
 ||jonatovnvwcpy.space^
 ||jonkcbomhjdvl.online^
 ||joomxer.fun^
-||joowrimbxopnu.site^
 ||jopfp.edeadshop.com^
 ||joqmzmdksuimx.online^
 ||jorcnuuk.com^
@@ -24254,6 +24339,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||jrrxbicxeekny.online^
 ||jrtuestoqzral.space^
 ||jrxolixgsveoq.website^
+||jrylxtnmayoom.online^
 ||jrzj.com/images/bgright_ad.jpg
 ||jrzj.com/img_index/*adv
 ||jrzj.com/img_index/guanggao
@@ -24423,6 +24509,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||jswz8.com/images/
 ||jsx.luyouwang.com^
 ||jsyunjihui.com^
+||jsyxwdsjazhyr.site^
 ||jsztl.com/img/particular/tbyhq.jpg
 ||jt5.dangbei.net/site/$domain=kan.znds.com,image
 ||jtav.cn^
@@ -24463,6 +24550,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||jugalehelly.rest^
 ||jugaohr.cn^$~third-party
 ||jugataefunkerspottah.cfd^
+||juggingchesilnidgets.cyou^
 ||juggler36.com^
 ||jugglingoverfedparalyze.com^
 ||juiceadv.com^
@@ -24492,12 +24580,14 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||juneworewyjyna.com^
 ||junior48.com^
 ||juniorregister.com^
+||juniperway.xyz^
 ||junlxlbsqp.com^
 ||junmediadclikrmdi.com^
 ||junopiggy.click^
 ||junshizhanlue.com^$third-party
 ||juntol.xyz^
 ||juoanvouymacf.site^
+||juoyvreicje.com^
 ||jup9.com^
 ||juqingw.com/js/tad
 ||jurbufaxkdttt.space^
@@ -24584,6 +24674,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||jyhrkuolyeoqb.space^
 ||jyhwlxpir7tevqxeuyh3vyfwptv2bjk.cfd^
 ||jyiwnb82b.com^
+||jylwetdthhwkf.site^
 ||jymqhypdvvbra.space^
 ||jynv.cn^
 ||jypgjzagcphbd.website^
@@ -24643,6 +24734,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||k7m4co459k.com^
 ||k8dm.com/960x70.
 ||k8mb640mta.com^
+||k8qkl6w9cfc4b98qfb5ujq.cfd^
 ||k8t39fu2n.com^
 ||k8velr77p.com^
 ||k8x3xjunl4ku9jh78z7tb6.cfd^
@@ -24836,6 +24928,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||kenaimerls.com^
 ||kendosliny.com^
 ||kentinedafile.org^
+||keptmarkkaa.cyou^
 ||kepubckokzzgb.online^
 ||ker2clk.com^
 ||kernelbudstwig.com^
@@ -24882,6 +24975,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||kffkehhcwydof.space^
 ||kfiqfearr.in^
 ||kfjbitxzlhijfcenxejc.top^
+||kfjnnbipaiwzt.space^
 ||kfnizrwzivcsu.site^
 ||kfoky43f5.5v8xnjmivocmuh6zul.cfd^
 ||kfrvhjpthtddk.site^
@@ -24970,6 +25064,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||kittycatking.com^
 ||kiuee8.com^
 ||kiuys812v6.com^
+||kivsqeribqemo.online^
 ||kivtuctzgxnrm.online^
 ||kiwanisosamin.com^
 ||kiwi8.top/media/plugins/jquery_confirm/
@@ -24977,6 +25072,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||kixllxpkxntlm.online^
 ||kiyala.uno^
 ||kj4gddo30.com^
+||kj72vq1neb8hgi.rest^
 ||kjakjdrvsbyom.online^
 ||kjbeseujnss.com^
 ||kjctsxcqsevth.online^
@@ -25023,6 +25119,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||kllpelaa.net^
 ||klmmnd.com^
 ||klmoiedmqhmcb.com^
+||klotqahfahmwf.com^
 ||klrtspet.net^
 ||kls24qtvc.com^
 ||klsqjcogadcvm.website^
@@ -25035,7 +25132,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||kmbvclcac.com^
 ||kmdjdu5cc.com^
 ||kme.zygehty.cn^
-||kmetheughs.cfd^
 ||kmfpbvvenjmd.com^
 ||kmlrzaoatmfwg.online^
 ||kmogpmyzqgtgb.website^
@@ -25217,6 +25313,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ktsiayevaxkoj.online^
 ||kttuskbnjauqr.website^
 ||ktxajexoooiso.space^
+||ktynylfidwrza.website^
 ||ktzfqdhougpnh.online^
 ||ktzhk.com/file/adv/
 ||ku2d3a7pa8mdi.com^
@@ -25238,7 +25335,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||kuazhi.com/zb_users/plugin/allshow/js/main.
 ||kuazhi.com/zb_users/plugin/allshow/js/main.js
 ||kubhwcmzzzmde.site^
-||kudrunloofas.cfd^
 ||kudtapgad.in^
 ||kueezrtb.com^
 ||kuerlefc.com^
@@ -25289,6 +25385,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||kvzscvzk0t.com^
 ||kw0xlh4wig.com^
 ||kw7addjwr.com^
+||kwahucohl.com^
 ||kwdefstvcoxrs.space^
 ||kwflvcdn.000dn.com^*.flv
 ||kwgvshdzl.com^
@@ -25312,7 +25409,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||kxsu.cn^
 ||kxvqoctjpdvzy.space^
 ||ky595images.com^
-||kyahshrubjellica.qpon^
 ||kygso.com/js/lrtk.js
 ||kykvi14n49.k8x3xjunl4ku9jh78z7tb6.cfd^
 ||kylepremixpliny.cyou^
@@ -25328,6 +25424,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||kzi6mbwbk.com^
 ||kzkbilfdgvusw.site^
 ||kzki21j8f6.com^
+||kzkwlixvlpczm.website^
 ||kzmphrytcwqgi.site^
 ||kzt2afc1rp52.com^
 ||kzuaxvomf.in^
@@ -25357,6 +25454,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||l6906qxga.com^
 ||l6h17ybxe.com^
 ||l7bcsnwc7nzr3uo.icu^
+||l7vbcj59r8ztxe.cfd^
 ||l855he4291rkrngfp63ul.cfd^
 ||l8opsdgim.com^
 ||l8rbwdji18.com^
@@ -25370,6 +25468,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||labgame.io/nt.js
 ||laboredlocket.com^
 ||laboresbracers.cyou^
+||labragritted.cfd^
 ||labraskulmet.com^
 ||labroidconfess.cyou^
 ||labuladong.github.io/algo/pictures/ad/
@@ -25379,6 +25478,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||lacisaboma.com^
 ||lackadaisicalkite.com^
 ||lackeysnaiobowels.cfd^
+||laconicbicetylgomeral.cyou^
 ||laconictuth.cfd^
 ||lacsguilds.com^
 ||lactasetooth.shop^
@@ -25400,7 +25500,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||lahoo.ca/api.php?mod=ad&
 ||lahoo.ca/slider
 ||laicityexhaust.cyou^
-||laicjing.cyou^
 ||laimroll.ru^
 ||lainagecullers.com^
 ||laisseroomierenjewel.cyou^
@@ -25481,6 +25580,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||lashesduo.com^
 ||lasingpmt.cfd^
 ||lastanonymous.com^
+||lastdiamond.pro^
 ||lastjobporkmanscalper.cyou^
 ||lasttaco.com^
 ||late-anxiety.com^
@@ -25521,6 +25621,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||lawtv.com.cn/jd_ceshi.html
 ||lawtv.com.cn/skin/newplayer/ads_dianshi.php
 ||lawtwhtlebvjd.online^
+||lawyeryunturf.click^
 ||laxativestuckunclog.com^
 ||laxativethem.com^
 ||layingframingcomrade.com^
@@ -25538,6 +25639,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||lbhcrgsqgbtfk.online^
 ||lbhs95fqkd.com^
 ||lbigxuzvuh4hfqelvxqjm9yom.cfd^
+||lbjgrjxrcfzgm8b.rest^
 ||lbosovartuxkv.online^
 ||lboswndciku.com^
 ||lbpusudllcoes.site^
@@ -25640,6 +25742,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||leektiylpi.com^
 ||leeleo.top^$third-party
 ||leesealish.rest^
+||leetcode.com/api/banner/qd-submission-banner/
 ||leetlinkage.com^
 ||leftliquid.com^
 ||leftnewsex.com/fb/fb_hilltopads.php
@@ -25888,6 +25991,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||linuxidc.com/linuxfile/linux$script
 ||linuxidc.com/linuxfile/list
 ||liopirrnlflykv.com^
+||lipbmatk.in^
 ||lipurialibant.rest^
 ||liquidfire.mobi^
 ||liquidincan.com^
@@ -25960,7 +26064,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ljxpbshzqmnxd.site^
 ||ljyzic8cr.com^
 ||lk0v8teerw.com^
-||lk1vocxv2ctoi7w5hx7cziui.cfd^
 ||lk54dfg87.com^
 ||lkchhakmezxiz.online^
 ||lkcoffe.com^
@@ -26322,6 +26425,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||lparnaro.com^
 ||lpcmyzlvyhmko.online^
 ||lpdm1k14h.com^
+||lpglnmmckehmt.site^
 ||lpiclzjsiwsaw.online^
 ||lpl.qq.com/*/data/LOL_MATCH2_NEWS_RECOMMEND_*_INFO.js
 ||lplimjxiyx.com^
@@ -26357,7 +26461,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||lrtveruyzyxhf.space^
 ||lruqanolg.com^
 ||lryfgwhaod.com^
-||lryojqlp.in^
 ||lrzlpnigfupflg.com^
 ||lsdkrd95t.com^
 ||lsfkadmo.com^
@@ -26398,6 +26501,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||lubexonerjerican.cfd^
 ||lubpscbqamwmr.site^
 ||lucidmedia.com^
+||luciferdonghua.in/*.html$subdocument,~third-party
 ||luckfullacinia.com^
 ||luckyads.com^
 ||luckyads.pro^
@@ -26438,6 +26542,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||luskunbendbotch.cfd^
 ||lusterslacier.cyou^
 ||lustroushaven.com^
+||luteciaozena.com^
 ||lutouwang.net/static/images/boss_gao_hb.jpeg
 ||lutouwang.net/static/js/mv_ad
 ||lutube2310.com^$~third-party
@@ -26469,6 +26574,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||lvbviraopkjr.com^
 ||lvdvltsid.com^
 ||lvfcnesfvrtpr.space^
+||lvmzzjcymaljb.website^
 ||lvnqnjiocnfvvk.com^
 ||lvpktwenaifrf.site^
 ||lvse.cn/output/block/html/
@@ -26483,6 +26589,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||lwcjnpzrmzzwn.site^
 ||lwddpuynxdtoe.space^
 ||lwdla7fjns.com^
+||lwefibfovsxrc.online^
 ||lwfdlv.icu^
 ||lwgadm.com^
 ||lwjvyd.com^
@@ -26500,6 +26607,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||lwrmft.icu^
 ||lwvilvoaclifn.site^
 ||lwvz4vwkc8.com^
+||lwxztrlcirgsn.com^
 ||lx2rv.com^
 ||lx5.homeporntuber.com^
 ||lxapk.com/wp-content/uploads/*.gif
@@ -26704,6 +26812,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||maccms.site^$third-party
 ||macd.cn/macd-topads.html
 ||macfans.org/vip/
+||machinerydistractattest.com^
 ||machreewhiz.com^
 ||maciesprososgoths.cyou^
 ||macularregauge.cfd^
@@ -26879,11 +26988,13 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mapbbqy.com^
 ||mapcommand.com^
 ||maper.info^
+||maplecoral.com^
 ||mappilaaverrer.com^
 ||mappycentare.com^
 ||maraisbowtie.com^
 ||marazma.com^
 ||marblediscussion.com^
+||marchshotgun.com^
 ||mardydemareewant.cyou^
 ||maredpt.com^
 ||marigoodby.cfd^
@@ -26933,7 +27044,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||markreptiloid.com^
 ||marksdespitelinear.com^
 ||markswaitingrouge.com^
-||markwcwokwebt.space^
 ||marlockpommergamed.cyou^
 ||marmotwillow.me^
 ||marmotwillow.org^
@@ -26948,7 +27058,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||marsads.com^
 ||marshalcurve.com^
 ||marsnextdoor.com^
-||martialrecessioninformant.com^
 ||martinshither.click^
 ||martted.com^
 ||marysbrickly.cfd^
@@ -26956,7 +27065,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mas.martech.yahoo.com^$domain=mail.yahoo.com
 ||masakeku.com^
 ||mascara21.top^
-||mascarapersonality.com^
 ||masculine-employment.com^
 ||mashlamchyack.click^
 ||masklink.org^
@@ -27068,6 +27176,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mbn.com.ua^
 ||mbn6duism5.com^
 ||mbnogpwkpqekc.space^
+||mbolfmybpcgrj.space^
 ||mbpbhnyearygv.site^
 ||mbqobdfnlplgs.online^
 ||mbreviewer.com^
@@ -27107,6 +27216,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mcpspxdlbchnr.online^
 ||mcpuwpsh.com^
 ||mcpuwpush.com^
+||mcrqobitegdlk.space^
 ||mcufzgnigghqb.site^
 ||mcupugojztic.in^
 ||mcurrentlysea.info^
@@ -27179,6 +27289,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||medianaplo.goaserv.com^
 ||mediapalmtree.com^
 ||mediasama.com^
+||mediatailor.*.amazonaws.com/v1/tracking/*/prod-shudder-mediatailor-config-via-sdk/$domain=watch.shudder.com
 ||mediate-ios-*.hyprmx.com^
 ||mediatescarf.com^
 ||mediation.goog^
@@ -27241,7 +27352,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mejwsadund.com^
 ||melamintimaeus.cfd^
 ||meldropmynas.cyou^
-||melisfolkway.cfd^
 ||melitisxenian.rest^
 ||mellodur.net^
 ||mellowhush.com^
@@ -27314,6 +27424,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||metepasreedily.rest^
 ||metesaxially.com^
 ||methodsdoldrumcloof.cyou^
+||methodydiaxon.cyou^
 ||metholwigging.click^
 ||metric.advanceautoparts.com^
 ||metric.wildadventures.com^
@@ -27378,10 +27489,10 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mharavczumra.in^
 ||mhdnspro.com^
 ||mhdulgiqdbksc.space^
-||mhgmbxdjtohmb.site^
 ||mhgu.cn^
 ||mhiiopll.net^
 ||mhittahqa.com^
+||mhjaqbwtbddre.online^
 ||mhltmuriywswa.online^
 ||mhlxxxekfd.com^
 ||mhmciof8ef.com^
@@ -27391,10 +27502,12 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mhuavwvdvdkbg.website^
 ||mhukzoikt.com^
 ||mhvvhwnusnqir.site^
+||mhw00qjpn.com^
 ||mhybzynmuovq.in^
 ||mi.gdt.qq.com^
 ||mi1804pen.com^
 ||mi1pbnrk8d.com^
+||mi2zs39i1.com^
 ||mianbao99.com/a/mianbao
 ||miaoshangmanhua.com/template/pc/skin01/images/250_250.
 ||miaoshu6.com/static/js/read.
@@ -27471,6 +27584,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mimicbeeralb.com^
 ||mimicromax.com^
 ||mimilcnf.pro^
+||mimirenemy.cyou^
 ||mimosaavior.top
 ||mimosaavior.top^
 ||mimosamajor.com^
@@ -27522,7 +27636,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||miscarriageapartment.com^
 ||miscoinbrassic.com^
 ||miscreantmoon.com^
-||miscropeasting.cyou^
 ||misdaubholding.com^
 ||miserly-phone.com^
 ||miserly-wrap.com^
@@ -27586,7 +27699,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mjne.dtdnnrs.cn^$third-party
 ||mjpauup21.com^
 ||mjpwanvakwyslm.com^
-||mjsblkiqsyo.com^
 ||mjttspamobkjs.space^
 ||mjucj37g2f298h22mg7n9tx9vc.rest^
 ||mjursnb.com^
@@ -27681,6 +27793,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mnrrk.com/yuhe/ote/js/pcgg.js
 ||mntzrlt.net^
 ||mnwor.xuanlishi.com^
+||mnxmyozesdeuy.website^
 ||mo-tuo.com^
 ||mo.freeindoapp.com^
 ||mo.gushiji.cc^
@@ -27878,6 +27991,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||motionlessbelief.com^
 ||motionlessmeeting.com^
 ||motionspots.com^
+||motivobeento.com^
 ||motogymkhana.goaserv.com^
 ||motoros-bukosisak.goaserv.com^
 ||motorsnag.com^
@@ -27929,6 +28043,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mp999.net/wp-content/uploads/*zgg
 ||mpb1.iteye.com^
 ||mphj.com^*Runtime/Js/
+||mplat-ppcprotect.com^$third-party
 ||mplaylist-ads.zadn.vn^
 ||mplaylist-ads.zascdn.me^
 ||mpnarmzgtlcbp.space^
@@ -28002,6 +28117,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||msrvt.net^
 ||msstatic.com/huya/main/img/mc-recom_
 ||mstoqchbixqa.com^
+||mszqqxjvmgtst.website^
 ||mt-api.itpub.cloud^
 ||mt.ssai.peacocktv.com^
 ||mt1exxfnf.com^
@@ -28048,7 +28164,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||muiiiwbdzkyvc.online^
 ||mujnfamihqce.in^
 ||mukkoiigam.com^
-||muktifidgetshreeve.cyou^
 ||mukundapur.go-static.info^
 ||mukwyxqfcsllp.online^
 ||mulchimbiber.com^
@@ -28140,7 +28255,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mwbvdaisktucw.site^
 ||mwdaiajelqcoe.website^
 ||mweb-hb.presage.io^
-||mwjm.ejro4hzkmjcw1zj9p.cfd^
 ||mwnawoazqkejo.online^
 ||mwrf.net/images/js/*mrf.js
 ||mwrf.net/images/mrf/
@@ -28193,6 +28307,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||mybestdc.com^
 ||mybjx.net/theme/default/js/common/bjx_service_
 ||mybjx.net/theme/default/js/common/duilianchn.js
+||mybofrbyntudu.online^
 ||mycasinoaccounts.com^
 ||mycodes.net/js/$image
 ||mycodes.net/js/*.js
@@ -28238,7 +28353,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||myqcloud.com/ad/
 ||myqcloud.com/wp-content/uploads/huoxingyun.
 ||myreqdcompany.com^
-||myrrholhugging.cyou^
 ||mysagagame.com^
 ||mysketchpad.com^
 ||mysteel.com/ads/
@@ -28267,6 +28381,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||myyssxljcljxh.website^
 ||myyyw.cc/play/jpg.php
 ||myyyw.cc/play/tu.php
+||myzontloos.cyou^
 ||mzamin.com/advert/
 ||mzaprkzksjutg.site^
 ||mzb60mu3z7.com^
@@ -28467,6 +28582,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||nbdysfxadsfji.website^
 ||nbegame.com/nbeos/*.jpg
 ||nbhedrelpl.com^
+||nbhidndwfvzni.site^
 ||nbhkgjqonsnqw.online^
 ||nbhofxmfeokrv.site^
 ||nbhwsdfzmjsr.com^
@@ -28500,6 +28616,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ndmeubgotanac.space^
 ||ndpbeicewi.com^
 ||ndpfxnu.com^
+||ndqkongzptvyp.website^
 ||ndroip.com^
 ||ndugmwzpfbeir.online^
 ||neads.delivery^
@@ -28537,7 +28654,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||negxkj5ca.com^
 ||nehpjdjqbafnvm.com^
 ||neighborlywatch.com^
-||nejdinodated.cfd^
 ||nekochat.cloud^
 ||nekostream.site^
 ||neladyhe.com^
@@ -28708,6 +28824,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||nfmovies.com/static/*.jpg
 ||nfmovies.com/static/210203.png
 ||nfnpyqupajfmo.website^
+||nfo1ug25f7p6pgwebfbbj68o.rest^
 ||nfohuqcivpi.in^
 ||nfrvficeao.com^
 ||nfuwow.com/static/nfuwow/source/front/new/images/
@@ -28727,6 +28844,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ngfruitiesmatc.info^
 ||nghivugi92.com^
 ||ngintip-rong.goaserv.com^
+||ngipmho6mbh1numgk.rest^
 ||ngmiqvdeyhjfx.site^
 ||ngowvulz.com^
 ||ngqedenika.com^
@@ -28745,7 +28863,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||nhatgqirrftok.site^
 ||nhentai.net/api/_/popunder?
 ||nhentai.to/ads/
-||nhentai.to/js/combined.*.js?
 ||nhgbdjs.com^
 ||nhgmymxth.com^
 ||nhjaykjwizofa.online^
@@ -28769,6 +28886,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||nichtscuvies.click^
 ||nichtsforay.cfd^
 ||nickeldefiancepriest.com^
+||nickelfrogman.click^
 ||nickhel.com^
 ||nidehetaira.com^
 ||nidolwfkiaw.in^
@@ -28812,7 +28930,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||nisjslzjxhyvl.site^
 ||nisnassoakingsaltary.cyou^
 ||nitentmousing.cfd^
-||nitriangyrates.com^
 ||nitrilplatoon.com^
 ||nitropay.com^$third-party
 ||niu07.com/gg/*.js
@@ -28848,6 +28965,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||nk527izjh9h3fr6.rest^
 ||nkalejcowzkwm.online^
 ||nkcrbcjsqixmo.site^
+||nkfkaznjegwbr.online^
 ||nkgei9o5m.tpnfwr2u3nykwl85kg.cfd^
 ||nkgmobguttncn.online^
 ||nkis.nikkei.com^
@@ -28911,6 +29029,9 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||no4k35w6zy.com^
 ||no99z05m4p.com^
 ||noagentfees.com^$subdocument,domain=independent.com.mt
+||nobbutsnicker.rest^
+||noblebench.biz^
+||noblebench.org^
 ||nobleblouse.com^
 ||noblecables.com^
 ||noblefellow.com^
@@ -28937,6 +29058,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||nomadsfit.com^
 ||nomandswitch.cc^
 ||nomarax.com^
+||nomismagell.rest^
 ||nonchalantnerve.com^
 ||nondescriptcrowd.com^
 ||nondescriptnote.com^
@@ -28954,6 +29076,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||nopewrhyjbp.com^
 ||nordpane.xyz^
 ||nordpresse.be/wp-content/uploads/$script
+||norkrory.com^
 ||normallydemandedalter.com^
 ||north-verification.com^
 ||northbridgeads.com^
@@ -29110,6 +29233,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ntrftrk.com^
 ||ntrftrksec.com^
 ||nttdldudg.com^
+||nttdvlsuwybxo.online^
 ||ntunwcfkynwjr.space^
 ||ntv.io^
 ||ntvk1.ru^
@@ -29132,6 +29256,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||nudieintice.com^
 ||nudnicklasts.com^
 ||nui.media^
+||nujapjnahfr.in^
 ||null-point.com^
 ||nullingacyls.com^
 ||nullnorth.com^
@@ -29277,7 +29402,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||o2x4h2txrc.com^
 ||o333o.com^
 ||o35jufwu6.com^
-||o3i71ip374zvnbzq.cfd^
 ||o3i7ognj25hinjw3pfvtm.rest^
 ||o40d17vln.com^
 ||o522zsxbgf.com^
@@ -29327,6 +29451,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||obepiiyefn.com^
 ||obeus.com^
 ||obeysatman.com^
+||obgwvssicmptz.space^
 ||objecthero.com^
 ||objectsnetwork.com^
 ||obligationpaltryroute.com^
@@ -29396,7 +29521,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||oczeilqyw.com^
 ||od6992uotl.com^
 ||odbyrzbelsqwl.online^
-||odczucxtaab.in^
 ||oddballreference.pro^
 ||oddlystudent.com^
 ||oddsserve.com^
@@ -29419,6 +29543,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||oehpisxqpylve.space^
 ||oeiyqsbbenvvb.site^
 ||oekkuthy.com^
+||oenmjrmpcefuy.space^
 ||oeokwelbdyfev.space^
 ||oeqbyhhzlsdvh.site^
 ||oestfjly.com^
@@ -29483,6 +29608,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||oghqvffmnt.com^
 ||oghxipocwoqx.in^
 ||oginstagram.id.goaserv.com^
+||ogioglfzpbfnr.online^
 ||ogjdslumrsqnm.site^
 ||oglalavoodoo.world^
 ||oglvbcuqfkame.space^
@@ -29505,7 +29631,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ohlladamnak.in^
 ||ohocleuchtealery.cfd^
 ||ohrdsplu.com^
-||ohyppheeswnqu.online^
 ||oi.fapnado.xxx^
 ||oi.transhero.com^
 ||oi0wm8b09.com^
@@ -29513,7 +29638,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||oidiaacrodus.click^
 ||oidkldxchgtii.site^
 ||oig.goasrv.com^
-||oigreykofphcz.site^
 ||oiitisdcarhwh.space^
 ||oililyjennet.click^
 ||oillessration.com^
@@ -29526,18 +29650,18 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||oiu132jhz.com^
 ||oiurcxasyutuu.website^
 ||oiyivlyqglj.com^
-||oizfzrjavugyq.space^
 ||oj1boygkz.com^
 ||oj2c0dkk4.com^
 ||oj95rctd5.com^
 ||ojaoaqtmzkyqm.website^
+||ojbqusfdvccpr.online^
 ||ojbuupgvpxg.com^
-||ojevjamihdgxf.site^
 ||ojfnmyrme.in^
 ||ojg8sflgl.com^
 ||ojh9bc9puh.com^
 ||ojhanmnumsi.in^
 ||ojkrmeocm.in^
+||ojlpdpiflrcaj.website^
 ||ojmqsgdzjcufq.site^
 ||ojn1zxz0ni.com^
 ||ojobjjol7.com^
@@ -29545,7 +29669,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ojrq.net^
 ||ojsdpydho.in^
 ||ojsjretiks.in^
-||ojwblyznkhapl.site^
 ||ojyktbviwfbqx.site^
 ||ojyozgssbtnkt.site^
 ||okaysurethat.com^
@@ -29570,6 +29693,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||okqeqtfitsfpj.website^
 ||okrasbj6.de^
 ||oktranhfyfa.com^
+||okuaribellota.cfd^
 ||okuofhyeuuoqyk.com^
 ||okytaettnknsv.site^
 ||olarodwood.com^
@@ -29720,12 +29844,12 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||onotkjty.com^
 ||onpaslsre.in^
 ||onsetcab.com^
+||onsxxhccetiru.online^
 ||ontj.com^
 ||ontrklnk.com^
 ||onttsrh5i.com^
 ||onx8.com/theme/tange/add/
 ||onx8.com/zb_users/theme/ydgreen/style/ad/
-||onxgaladrj.in^
 ||onxxmfrfpkbit.site^
 ||onyvelamen.click^
 ||onzj79fce.com^
@@ -29759,9 +29883,9 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||op95.*/js/foot.js
 ||opalquill.com^
 ||opass.goaserv.com^
+||opbpbhnofjfdr.online^
 ||opctikzijfib.in^
 ||opdruqoh.in^
-||opecxanthan.com^
 ||open.e.kuaishou.cn^
 ||open.e.kuaishou.com^
 ||open.isnssdk.com^
@@ -29812,7 +29936,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||opposite36.top^
 ||oppositeoperation.com^
 ||opptmzpops.com^
-||opsqpsncwswrg.site^
 ||opsyburned.com^
 ||opt.legalhelpadvisor.com^
 ||opt8.co^
@@ -29834,9 +29957,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||opus-whisky.com^
 ||opybofbydoquo.site^
 ||opzphurkro.com^
-||oqbzwuamhwfy.in^
 ||oqcw1f9yw.com^
-||oqdbkysendtnp.online^
 ||oqdwahriht.in^
 ||oqedci.xyz^$third-party
 ||oqfy4va7a.com^
@@ -29871,6 +29992,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||orchidgenius.com^
 ||ordfkfcnrrlzr.online^
 ||ordhinner.com^
+||ordjilhcqpohm.online^
 ||orejonpitwork.com^
 ||oremanga.net/wp-content/uploads/*.gif
 ||orfmrtneswpfu.website^
@@ -29951,7 +30073,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||oss-cn-shanghai.aliyuncs.com/feimobileA.js
 ||ossmightyenar.net^
 ||ossulthvlbusc.online^
-||ostealtinta.cyou^
 ||ostlon.com^
 ||osvlblnxktccy.site^
 ||oswatzkzeowt.in^
@@ -30059,7 +30180,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||overfagchattah.com^
 ||overflow33.com^
 ||overgotcaries.com^
-||overinkgagers.cyou^
 ||overjoyedpsychology.pro^
 ||overkick.com^
 ||overkillsoundtracks.goasrv.com^
@@ -30073,16 +30193,17 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||overture.com^
 ||overture34.top^
 ||ovgadhtcyvak.in^
+||ovisaccorf.rest^
 ||ovjtceagpk.in^
 ||ovmcyefpakkjg.online^
 ||ovpniyavjvob.com^
 ||ovtgamosh.in^
-||ovulemailmen.com^
 ||ow5a.net^
 ||owalqwcmzucjs.space^
 ||owcblfqixcufl.website^
 ||owemementobenshi.cfd^
 ||owenistgaiassa.rest^
+||owhvuvjibjhu.in^
 ||owlabjkihtuue.online^
 ||owlbees.com^
 ||owlreporter.com^
@@ -30111,6 +30232,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||oxlrblhsjtafa.space^
 ||oxlueigiwmyxh.com^
 ||oxmanwashier.cyou^
+||oxteguqywjrlv.space^
 ||oxtsale1.com^
 ||oxwsfitucxc.in^
 ||oxygenfuse.com^
@@ -30346,6 +30468,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||pantomime32.top^
 ||pantomimemailman.com^
 ||pantyhosecool.com/stig/
+||panyarbks.click^
 ||panyh123456.cn^
 ||paopaoche.net/public/bd/article_inc.js
 ||paopaoche.net/skins/count.js
@@ -30553,6 +30676,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||pdprocessosage.cyou^
 ||pdtffl.icu^
 ||pduerkul.com^
+||pduslwkmxvrkb.website^
 ||pdvacde.com^
 ||pdzmkymbyhqsu.website^
 ||pdzrlzffdtgig.site^
@@ -30572,7 +30696,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||peachring.com/popunder
 ||peacockvowel.com^
 ||peacyx.com^
-||peafzfaghradr.com^
 ||peak.state.goaserv.com^
 ||peakbeach.pro^
 ||peakcreator.com^
@@ -30741,7 +30864,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||pggmyriiauwnw.com^
 ||pgiergxvckyxe.com^
 ||pgiguiqult.com^
-||pgjazhdxsg.com^
 ||pgkaouggnuvqj.site^
 ||pglstatp-toutiao.com^
 ||pgmediaserve.com^
@@ -30878,7 +31000,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||pierisrapgae.com^
 ||pierrebotton.com/global/
 ||pietexture.com^
-||piezmeyntraf.com^
 ||pifjnobjj.com^
 ||pigeonkit.com^
 ||pigeonsetc.com^
@@ -30904,6 +31025,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||pimoverfee.com^
 ||pimpandhost.com^$subdocument
 ||pimpbunny.com/js/popunder-inject.js
+||pimpbunny.com/static/v*/images/advertise/
 ||pimpledpolewigretook.cfd^
 ||pincai.com/js/pubuliu.
 ||pincai.com^$third-party
@@ -30921,6 +31043,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||pinklabel.com^
 ||pinlue.com/error/bangolike.js
 ||pinnetdor.cfd^
+||pintleseyedotaltern.cfd^
 ||pinusproviso.click^
 ||pinyltabled.rest^
 ||pioehftjwwtqe.website^
@@ -31004,6 +31127,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||pjtime.com/js/show_ad
 ||pjuxtxwhkokva.online^
 ||pjvxjrzifzjzw.online^
+||pjxzzuqucxsdg.site^
 ||pjy55d.com^
 ||pk910324e.com^
 ||pkbjr.wildthreadsco.com^
@@ -31049,6 +31173,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||planner.tiscali.it^
 ||planscul.com^
 ||plantationexhaust.com^
+||plantedschism.cyou^
 ||plantviolet.com^
 ||plarimoplus.com^
 ||plasmidjerky.com^
@@ -31099,6 +31224,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||playvideoclub.com^
 ||playvideodirect.com^
 ||playwire.com^
+||playzip.com/static/js/abcd.js
 ||plbqsafhuanug.com^
 ||pleasantalpaca.com^
 ||pleasantinformation.com^
@@ -31163,6 +31289,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||pmxakeiswmylk.space^
 ||pmzdnfhaqtqgg.website^
 ||pn.tickets.openroadsrally.com^
+||pn.ybp.yahoo.com/ab/imp/
 ||pn.ybp.yahoo.com^
 ||pn9f3utrxu.com^
 ||pnbglewqjxmab.space^
@@ -31226,6 +31353,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||pojuko.buzz^
 ||pokesoku.goaserv.com^
 ||pokiergomasta.cfd^
+||pokiestsyphon.cyou^
 ||polarcdn-terrax.com^
 ||polaridsyre.com^
 ||polarmobile.com^
@@ -31283,7 +31411,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||popdemission.com^
 ||poperblocker.com^
 ||pophandler.net^
-||popiemarsala.cfd^
 ||popinacelektrameered.cyou^
 ||popinads.com^
 ||popjoybivial.com^
@@ -31417,11 +31544,13 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||potorooverbumanice.cyou^
 ||potskolu.net^
 ||potslascivious.com^
+||potworthubcapsrooting.cfd^
 ||pouchykappe.com^
 ||pouffescalaber.rest^
 ||pouletoutwin.cfd^
 ||pourrispodzols.com^
 ||poutedtarsale.cyou^
+||povpmffvjfroc.space^
 ||pow46ru6c.com^
 ||powderencouraged.com^
 ||powdrycrust.click^
@@ -31463,6 +31592,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||pq8hypyajn.com^
 ||pqgowujqezaow.website^
 ||pqi.goasrv.com^
+||pqoougqlowuud.website^
 ||pqorwwnymucaj.online^
 ||pqpauhtkbh.icu^
 ||pqptuwdqvzzpp.online^
@@ -31793,7 +31923,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||psf805.xyz^$~third-party
 ||psgpllf.com^
 ||psgsnedzctlsk.online^
-||psilemjexhttc.site^
 ||psjadixqzliqg.online^
 ||psma02.com^
 ||psnxiljx.com^
@@ -31801,6 +31930,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||psonstrentie.info^
 ||psovieagility.com^
 ||psrfbr.icu^
+||psseycnscpvfe.space^
 ||pssvc.iqzone.com^
 ||pssy.xyz^$third-party
 ||pstatp.com/site/reads-sdk*/*.js
@@ -31845,7 +31975,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ptoakrok.net^
 ||ptougeegnep.net^
 ||ptp22.com^
-||ptr.duckier.com^
+||ptpotldxjajmq.website^
 ||pttoblakstpjti.com^
 ||pttptt.cc/site/all.
 ||pttraffic.online^
@@ -31997,7 +32127,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||purpose36.com^
 ||purposepipe.com^
 ||purr.javawhiskers.co.uk^
-||purrmolify.cyou^
 ||pursuedduvetyn.click^
 ||puruhawilrone.com^
 ||push-sdk.com^
@@ -32047,7 +32176,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||putonghua520.com/skins/10ym/3jin.gif
 ||putonghua520.com/skins/10ym/baicai.gif
 ||putrr7.com^
-||putsaggies.com^
 ||puttifumiest.cyou^
 ||pututzdgwybrha.com^
 ||puukszmn.com^
@@ -32142,7 +32270,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||pzklpvmtqgraw.space^
 ||pzmu7go7i2.com^
 ||pzpcbt.icu^
-||pzpvrkegstxrv.site^
 ||pzsvp.theadventurechallenge.com^
 ||pztnzqwz.icu^
 ||pzzkyiyiwhfkm.space^
@@ -32150,6 +32277,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||q0m9dkp5c.com^
 ||q1.yyxwzx.com^
 ||q1c1pmwv6uy5xk3j8rxq6t.cfd^
+||q1jzkn6l1bxq6roj1bq155io6kgzoqwhpy.cfd^
 ||q1ls1ho9x7wsxlu.icu^
 ||q1txsah8s.com^
 ||q1v2f4.com^
@@ -32160,6 +32288,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||q4173l5op.com^
 ||q4fk1v6pm5mzbpk.3gjktxpz1wnyen.cyou^
 ||q58nf16jd3.com^
+||q5np8n3ffzm1e5fcm35mpwz849.rest^
 ||q5viqnac3i.com^
 ||q643s5wiiz.com^
 ||q6iw41lkk.com^
@@ -32190,6 +32319,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||qakfzutan.in^
 ||qamdyvygzruekm.com^
 ||qamrhjeeaacwp.online^
+||qaoofwzqifvpk.site^
 ||qapuote.cn^$~third-party
 ||qaqmhckwsblmy.space^
 ||qatarvisitor.goaserv.com^
@@ -32375,10 +32505,10 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||qizhihaotian.com^*.js
 ||qizq4hn7pr.com^
 ||qjjnhhvkmssxj.site^
+||qjlwjjggqcoj.com^
 ||qjmjwodwmervd.website^
 ||qjncxgwhbtecj.website^
 ||qjqdkli0ag.com^
-||qjqkymegl.com^
 ||qjumtldkwmila.site^
 ||qjvfnijsfmtnc.website^
 ||qjzeasrusnday.website^
@@ -32428,6 +32558,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||qmtrnqp900.com^
 ||qmwxb.com/skins/2/images/qp001.gif
 ||qmy3lj9.2kym81ng2zefcxinqm.cyou^
+||qmywsmlwutwcx.online^
 ||qncye.com/ads/
 ||qneb.cn^
 ||qnfonjdhdpx.com^
@@ -32451,6 +32582,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||qojseyonoj.com^
 ||qompeoajm.com^
 ||qomskihybqgld.site^
+||qonwojziazcdv.website^
 ||qonyorfwzzwdo.site^
 ||qoqh.com^
 ||qoqqgkzavy.com^
@@ -32540,7 +32672,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||qslbgfkl.com^
 ||qsncpqbnathon.site^
 ||qsne.cn^
-||qspqdyprlwuep.online^
 ||qsptv.com/tpl/newstyle/js/extension.js
 ||qsseunyggnlic.site^
 ||qsskp.legalinjuryadvocates.com^
@@ -32590,6 +32721,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||quartzlotus.com^
 ||quasaransarie.cfd^
 ||quasherscops.com^
+||quattycelebe.cyou^
 ||qubmedkjzaidi.space^
 ||qucxwvt.com^
 ||que.digital.goaserv.com^
@@ -32617,6 +32749,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||quicklyedit.com^
 ||quicksandear.com^
 ||quicktrick.net^
+||quickwillow.com^
 ||quickwitteddeath.com^
 ||quieterangle.rest^
 ||quietknowledge.com^
@@ -32681,17 +32814,18 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||qvpublish.com^
 ||qvrwjxanhbqwd.site^
 ||qvscbfsycupgc.website^
-||qvtsdmtmmp.com^
 ||qvunfguuday.com^
 ||qw7fi6e194.com^
 ||qwbeznyeyonyr.space^
 ||qwblog.cn/localfile/20200612230036.gif
 ||qwerty24.net^$third-party
 ||qwfbiujsknjk.com^
+||qwigxisdgvgbl.website^
 ||qwikln.com^
 ||qwiudbnaiio.com^$third-party
 ||qwjjfgqlfkmih.site^
 ||qwkrsjiufwkks.site^
+||qwlukwcsh.com^
 ||qwnzzp50x.com^
 ||qwpgaahuwo.com^
 ||qwrajdbqlhxhe.site^
@@ -32734,7 +32868,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||qzgn652dp.com^
 ||qzhjpkgifhcfh.space^
 ||qzhyc.com.cn/g.
-||qzizvxzcdvxnd.website^
 ||qzone.la/Scripts/m.js
 ||qzpbwq.com^
 ||qzs.gdtimg.com^
@@ -32804,6 +32937,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||racingorchestra.com^
 ||rackcdn.com/htv/banners/$domain=hanime.tv
 ||rackedscurfcarrizo.cfd^
+||racketyemydesmaumet.cyou^
 ||rackforstorage.com^
 ||racunn.com^
 ||radar.josianamendes.adv.br^
@@ -32851,7 +32985,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rainyrule.com^
 ||raisinggrannyexplode.com^
 ||raisingpeppermint.com^
-||rajkusfa.in^
 ||rak8s.com^
 ||rakefulseorita.cfd^
 ||rakegrossopterins.cyou^
@@ -32930,7 +33063,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ravenrainbow.com^
 ||ravenwaterfall.com^
 ||ravm.tv^
-||raw-co.com^
 ||raw.githack.com/*/*/main/antiadblock/2.0/code.min.js
 ||raw.githubusercontent.com/easylist/easylist/master/docs/1x1.gif
 ||rawasy.com^
@@ -32994,7 +33126,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rdbntatvczums.website^
 ||rdchdwkqmdhxr.website^
 ||rddywd.com^
-||rdemlukxlxtrj.online^
 ||rdgck4jo4.com^
 ||rdhrtfdrttyuyk.site^
 ||rdipmrbwgvk.com^
@@ -33120,7 +33251,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||redcnzgpoyvlm.online^
 ||reddit.com/api/request_promo.json
 ||redgifs.com/assets/js/goCtrl
-||rediads.com^
+||rediads.com^$third-party
 ||redintelligence.net^$third-party
 ||redir-v4.tidalspring.xyz^
 ||redir.bluespringcoast.com^
@@ -33265,6 +33396,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rendingfrenal.click^
 ||rendkryptolbutenyl.cfd^
 ||renintamises.com^
+||renninascotspulicid.cyou^
 ||renoisba.rest^
 ||renote.*/assets/sp_inline_ad_
 ||renote.*/assets/sp_overlay_ad_
@@ -33300,7 +33432,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||requisite57.com^
 ||rereddit.com^
 ||rereerehone.cyou^
-||rergkrakgvxpa.online^
 ||res*.pinpai8.cn^
 ||res.17track.net/asset/imgs/shopify/ShopifyApp.gif
 ||res.adx.opera.com^
@@ -33315,6 +33446,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rescuerhino.com^
 ||resealwattis.click^
 ||research.leads360.com^
+||researchgate.net/delivery/manager.js
 ||resentproduces.com^
 ||resentreaccotia.com^
 ||resep-resep-2.go-static.info^
@@ -33389,7 +33521,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||reverendfry.com^
 ||reversible68.com^
 ||reversionprunesterrific.com^
-||reveteowning.qpon^
 ||revetetupik.click^
 ||revimedia.com^
 ||revivalvoice.com^
@@ -33406,7 +33537,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||revupads.com^
 ||reward-api.csjplatform.com^
 ||rewardsaffiliates.com^
-||rewardskouros.com^
 ||rewardtk.com^
 ||rewashcastledivylike.cfd^
 ||reweddiamins.cfd^
@@ -33545,6 +33675,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ringplant.com^
 ||ringsrecord.com^
 ||rio9s1zdpd.com^
+||riojwkeovrxej.site^
 ||riotousglaked.click^
 ||ripaustryffelia.goasrv.com^
 ||ripe-heart.com^
@@ -33573,6 +33704,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ritzykey.com^
 ||ritzyrepresentative.com^
 ||ritzyveil.com^
+||rivageaerily.cfd^
 ||rivcash.com^$third-party
 ||riveledstyrol.com^
 ||riverhit.com^
@@ -33582,7 +33714,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rivo.vin/rivo-stealer/
 ||rivo.vin/vi|
 ||rixengine.com^
-||rixyzarf.qpon^
 ||riymolmuythwx.online^
 ||rizvjltspthui.online^
 ||rj0hrgrbeo.com^
@@ -33604,6 +33735,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rkgzpyhholgnl.online^
 ||rkhddfalgwcmr.online^
 ||rkjmhv2lvh.com^
+||rkklrfqjvpe.com^
 ||rkmqdatokmwfj.online^
 ||rkoockdu.in^
 ||rkoqurba.in^
@@ -33636,6 +33768,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rmishe.com^
 ||rmlnxdoivcjry.website^
 ||rmmhboxcnghhr.site^
+||rmoqbjqkjtnwf.website^
 ||rmshqa.com^
 ||rmt827wgr.com^
 ||rmv8gc43g.com^
@@ -33643,7 +33776,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rmxwwbrvvyxss.website^
 ||rmxzerteuhgaw.online^
 ||rmzsglng.com^
-||rmzzjmbshnjbo.space^
 ||rn221.xyz^*.gif
 ||rn30y7u7h.com^
 ||rn9o7vpj.5ohjqt8t5hlgeu5nzpew5h78u.cyou^
@@ -33678,6 +33810,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||robotgarages.com^
 ||robureulogia.cyou^
 ||robustbass.com^
+||robustkettle.info^
 ||robustlamp.com^
 ||robustloaf.com^
 ||robustpsychology.com^
@@ -33740,6 +33873,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rootzaffiliates.com^
 ||ropiesteulerraspish.cfd^
 ||roplochscreve.click^
+||roppelatersheatful.cyou^
 ||ropsumemu.com^
 ||ropzukflaqwsgu.com^
 ||roqiedqabjkkd.online^
@@ -33838,7 +33972,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rrpaafci9i.com^
 ||rrpbdjwpvqovf.online^
 ||rrpbonj6pfzv2b6z.cfd^
-||rrr.org.au/ads.json
 ||rrsxes4oy.com^
 ||rrttupskvzued.online^
 ||rrxqryhjgsmcf.space^
@@ -33847,6 +33980,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rs-stripe.com^
 ||rs.aoxx69.net/image/banner/
 ||rs.picmega.com^
+||rsbnxuifyaawd.website^
 ||rsc.cdn77.org/*.mp4$domain=91porn.com
 ||rsc.zenivora.info^
 ||rsecahgkyjzas.site^
@@ -33856,6 +33990,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rsqa.idc.goasrv.com^
 ||rsriezdmvjocq.com^
 ||rsrldrnubehntu.com^
+||rsrzfrzjvuzzr.website^
 ||rss-loader.com/interres/$subdocument,third-party
 ||rst.pornyhd.com^
 ||rstqbtoqrxbvpk.com^
@@ -33957,7 +34092,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rtb-useast-v4.bid4advertising.com^
 ||rtb-useast-v4.bidargo.com^
 ||rtb-useast-v4.blastmedia.site^
-||rtb-useast-v4.cortexbid.com^
 ||rtb-useast-v4.cpmme.com^
 ||rtb-useast-v4.cranberryads.com^
 ||rtb-useast-v4.epikads.com^
@@ -34026,6 +34160,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rtb2-apac.affinity.net^
 ||rtb2-apac.onenativeads.com^
 ||rtb2-eu.affinity.net^
+||rtb2-eu.branchdsp.io^
 ||rtb2-eu.convergeselect.com^
 ||rtb2-eu.mobidick.xyz^
 ||rtb2-useast.adsync.global^
@@ -34068,6 +34203,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rtk.trk.planaheadsupport.com^
 ||rtmark.net^
 ||rtmtuclivckwu.site^
+||rtmyrhdfbzsmk.com^
 ||rtouchingthewaterw.com^
 ||rtrhit.com^
 ||rttoelywidrqu.website^
@@ -34146,6 +34282,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rusinsawbill.com^
 ||rusnext.ru/advar.js$script
 ||rusppiah.in^
+||russeltariana.rest^
 ||russia.goaserv.com^
 ||rustfulzips.cfd^
 ||rusticfrench.com^
@@ -34169,6 +34306,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||rvdkjn.icu^
 ||rvetreyu.net^
 ||rvewffaozx.com^
+||rvffpkqpkfqfl.online^
 ||rvsq.goasrv.com^
 ||rvvqgcfvwxemz.website^
 ||rvzzlpmsg.com^
@@ -34422,7 +34560,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||sailif.com^
 ||sainwertapr.com^
 ||saipsoan.net^
-||sakeretinanercocus.cyou^
 ||sakiganched.click^
 ||saladattic.com^
 ||saladfuel.com^
@@ -34502,6 +34639,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||saplingtyndvacual.cyou^
 ||sapnest.com^
 ||sapotatruth.com^
+||sappedeyeflap.cfd^
 ||sapphirelilac.com^
 ||sappleshights.click^
 ||saptiledispatch.com^
@@ -34600,7 +34738,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||scarfsbeccoapyrase.cfd^
 ||scarfsmash.com^
 ||scarlexa.com^
-||scarreddeponer.com^
 ||scashwl.com^
 ||scatteredheat.com^
 ||scatteredstream.com^
@@ -34704,7 +34841,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||scupio.net/kanglei/
 ||scurra.space^
 ||scutagestriperantonia.cyou^
-||scutalriotersungrown.qpon^
 ||scutteraccostiserite.cfd^
 ||scw98.com/ADMM.
 ||scw98.com/js/Index
@@ -34835,6 +34971,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||seeneey-rlz.goasrv.com^
 ||seenitro.com^
 ||seenvault.com^
+||seepedenticed.com^
 ||seesaa.net/common/under.html$domain=news4wide.net
 ||seespice.com^
 ||seethesslithy.click^
@@ -34858,6 +34995,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||selector.voltaxam.com/ads
 ||seleroanoke.com^
 ||selfassured-celebration.com^
+||selfcontrolextraordinary.com^
 ||selfishlet.com^
 ||selfishsea.com^
 ||selfishsnake.com^
@@ -35092,7 +35230,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||sffsdvc.com^
 ||sfgansey.com^
 ||sfgprze.cn^$~third-party
-||sfiowpswyrit.in^
 ||sfkldbkldgdgh.com^
 ||sflryh.com^
 ||sfnqwdczblgnt.online^
@@ -35102,7 +35239,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||sfydaeqxwbhla.online^
 ||sfzjk57ov.com^
 ||sga2frwjjh.com^
-||sgaukdlj.com^
 ||sgbrftxioksgf.online^
 ||sgend.net:^$~third-party
 ||sgfsdvc.com^
@@ -35136,7 +35272,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||sh996.dftoutiao.com^
 ||shaajinby.bochahao.com^$~third-party
 ||shabby-constant.com^
-||shackleunbed.cyou^
 ||shacreyysietg.website^
 ||shadeship.com^
 ||shadowhunters.goaserv.com^
@@ -35188,7 +35323,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||sharemedia.rs^$third-party
 ||sharestallboyfouette.cyou^
 ||sharethrough.com^$third-party
-||sharirarichesmoghan.cfd^
 ||sharkspilies.com^
 ||sharkvidskr.com^
 ||sharpofferlinks.com^
@@ -35303,7 +35437,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||shop.tbadni.com^
 ||shop1380560201727.goasrv.com^
 ||shopeasy.by^
-||shoranspikeentwite.cfd^
 ||shortenoverleg.com^
 ||shorterwanderer.com^
 ||shortpixel.ai^
@@ -35358,7 +35491,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||siderain.com^
 ||sidestarwinderjpn.goaserv.com^
 ||sidetrades.com^
-||sidlersmisses.cyou^
 ||sidlesunfall.com^
 ||sidney.ps.goasrv.com^
 ||siduohua.top^
@@ -35391,6 +35523,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||sill-www.go-static.info^
 ||sillerydecrown.com^
 ||sillyscrew.com^
+||silvanhexaped.cyou^
 ||silvanosulzarty.goasrv.com^
 ||silvermob.com^
 ||silverwhitebirds.co^
@@ -35444,7 +35577,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||sinajs.cn/t4/apps/publicity/static/wbad.js
 ||sinajs.cn/t6/home/js/pl/guide/adforfqy/
 ||sinajs.cn/t6/home/js/pl/guide/bigday/
-||sincequick.com^
 ||sincerebuffalo.com^
 ||sincerepelican.com^
 ||sinceresubstance.com^
@@ -35466,7 +35598,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||sireniaellipse.com^
 ||siresbearm.com^
 ||sireundermineoperative.com^
-||sirkisubsidyunbulky.cyou^
 ||sirsplajp.com^
 ||sirupsdugdug.com^
 ||sisfonfcxsqgm.online^
@@ -35486,6 +35617,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||sitimasfufastiess.goaserv.com^
 ||sitrepsoning.rest^
 ||situateddivine.com^
+||situremelt.com^
 ||sitv.com.cn/cookiead.php
 ||siutaodka.com^
 ||sivycafybemude.com^
@@ -35599,6 +35731,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||slickcontent.com^
 ||slickdeals.net/ad-stats/
 ||slickerodwyer.com^
+||slickstream.com^$third-party
 ||sliddertineine.cfd^
 ||slideff.com^
 ||slifpzvyfomsp.website^
@@ -35617,10 +35750,10 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||slit.cn/slimages/
 ||sljgtpfvyfgod.space^
 ||sljzidwidlgul.online^
+||slmmxxqfaxtpi.website^
 ||slnrztuofmyct.website^
 ||slobsgraftredely.cyou^
 ||slodchessel.cyou^
-||sloggerdels.qpon^
 ||slooshsnarer.com^
 ||slopedcharter.com^
 ||slopesoap.com^
@@ -35631,10 +35764,10 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||slotslotions.cyou^
 ||slourslicers.com^
 ||slprwfs5k.com^
-||slqdkguiypxzu.online^
 ||sltraffic.com^
 ||sluicedevastating.com^
 ||slunkenfulgora.click^
+||slvzdlulfuskb.space^
 ||slz99md2o.com^
 ||sm-cloud.yunsafe.top^
 ||sm.ign.com/zdadkit*.js
@@ -36007,6 +36140,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||sopranishamim.com^
 ||sorbetbungler.com^
 ||sorbickinkly.rest^
+||sorbishbrazils.cfd^
 ||sorbolmorvinsocials.cfd^
 ||sore-war.com^
 ||sorebear.com^
@@ -36084,7 +36218,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||spadsync.com^
 ||spahierectercandyh.cyou^
 ||spakkjxonfaks.space^
-||spaldceded.qpon^
 ||spaniardinformationbookworm.com^
 ||spanish-speakingsecularisemethod.com^
 ||spankbang.com/api/*?ad_zone=
@@ -36175,7 +36308,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||spitefulmom.com^
 ||spitefulriver.com^
 ||spittlegrame.cfd^
-||spjrfcogai.com^
 ||spkeokimt.com^
 ||spklmis.com^
 ||spkqcrlngemrv.online^
@@ -36193,7 +36325,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||splicebook.com^
 ||splicky.com^
 ||splodgelunatickhakis.cfd^
-||spmdauzpayeda.space^
 ||spmkvrhdswqen.space^
 ||spnuninugr.com^
 ||spoilgemara.com^
@@ -36278,6 +36409,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||spuriousbase.com^
 ||spurioussquirrel.com^
 ||spuriousstranger.com^
+||spurtershukria.com^
 ||spwffobkqgykl.website^
 ||spy.epornleak.com^
 ||spy.taboo-game.com^
@@ -36296,6 +36428,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||sqsuchgcidrrn.space^
 ||squadtee.net^
 ||squalidscrew.com^
+||squalmdecator.com^
 ||squarecamel.com^
 ||squeakzinc.com^
 ||squealingturn.com^
@@ -36458,6 +36591,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||stackadapt.com^
 ||stackup-ai.com^$third-party
 ||stadig.ifeng.com^
+||staff.livedoor.blog/pickup-card$script
 ||staff.livedoor.blog/slot-fallback$script
 ||staffboozerenamed.com^$~third-party
 ||stage.exartb.com^
@@ -36642,6 +36776,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||static.fa-mag.com^
 ||static.felixads.com^
 ||static.fidgiantback.com^
+||static.filecrypt.to/images/*.mp4
 ||static.fusionforcex.com^
 ||static.game-state.com/images/main/alert/replacement/
 ||static.gamedistribution.com/ad-block/
@@ -36753,6 +36888,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||steadfastseat.com^
 ||steadfastsound.com^
 ||steadfastsystem.com^
+||steadycoast.biz^
 ||steadycopper.com^
 ||steadygarden.pro^
 ||steadyglobe.com^
@@ -36913,7 +37049,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||strivesidewalk.com^
 ||strivesquirrel.com^
 ||strjlkebymgdy.site^
-||strobedturtlet.com^
 ||strokesystem.com^
 ||strongercity.com^
 ||strongersummon.com^$~third-party
@@ -37151,7 +37286,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||svdpgmt.cn^
 ||svhw.cn^
 ||svi7vnxcv.com^
-||svjvuwevdwqxv.space^
 ||svmfpwebpfiwn.website^
 ||svnjbspl.goaserv.com^
 ||svntrk.com^
@@ -37215,6 +37349,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||swqerog.com^
 ||swqsmxpjmtupv.space^
 ||swtelxqxiirgb.website^
+||swumteshqlocw.online^
 ||sx.fakjkwp.cn^
 ||sx2sg2t5sd.com^
 ||sxdxdxezkc.com^
@@ -37234,7 +37369,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||syb8jon4zb.com^
 ||sycamore63.top^
 ||syceesamekhsalumnae.cfd^
-||syconidexcheat.cfd^
 ||sydfoutra.cfd^
 ||syejhsxaag.com^
 ||syeniteexodoi.com^
@@ -37298,6 +37432,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||szcipilourzpu.website^
 ||szenrfx.com^$~third-party
 ||szexma.com^
+||szeydcvubtkcz.website^
 ||szfcol.com/images/wxright240.jpg
 ||szfcol.com/js/siteAd.js
 ||szfmxsseuoqpc.space^
@@ -37404,6 +37539,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||taenitebows.click^
 ||taf9vs2wz.com^
 ||taffetyyoe.click^
+||tafwizkibbled.cyou^
 ||tag.regieci.com^
 ||tag.travelreykjavik.com^
 ||tag.winister.app^
@@ -37436,7 +37572,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||takecareproduct.com^
 ||takeoverrings.com^
 ||takkmemeb.com^
-||talayotparecy.cfd^
 ||talbatecndfvy.space^
 ||talcoseliukiu.com^
 ||talcoselobossaeume.cyou^
@@ -37494,6 +37629,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||tapi.apkpure.net^
 ||tapingferocitymadeira.com^
 ||tapioni.com^
+||tapirusrehale.cyou^
 ||tapit.com^
 ||tapjoy.com^
 ||tapjoy.net^
@@ -37507,6 +37643,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||tapsense.com^
 ||tapstat.ru^$third-party
 ||tapulsads.ru^
+||taqrlkoktslxq.website^
 ||tarauacanoticias.go-static.info^
 ||tarbfjimpnnbvi.com^
 ||tarboxcoco.cyou^
@@ -37546,6 +37683,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||tattiesdefined.com^
 ||tattiesstomped.com^
 ||tatu.advatx.com.br^
+||taumlanguorguly.cfd^
 ||taunphoik.com^
 ||taut-nature.com^
 ||taversroomthy.com^
@@ -37577,6 +37715,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||tbnuacnbzsvgc.site^
 ||tbpot.com^
 ||tbthrfrgkqltpw.com^
+||tbwkyikzyfobw.space^
 ||tc.dqpumx.com^
 ||tc.qzwxrtyk.com^
 ||tc7y2avdw2.com^
@@ -37590,6 +37729,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||tchaitruemanspoffle.cyou^
 ||tchzqrkaemkwp.online^
 ||tcjuxomrldlyw.site^
+||tckmehcbollig.space^
 ||tcliktrc.online^
 ||tcmap.com.cn/js/b_
 ||tcmxmlu.com^
@@ -37806,6 +37946,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||thanksgivingdelights.com^
 ||thanksgivingdelights.name^
 ||thanosofcos5.com^
+||thatdguavina.cfd^
 ||thatdlphillynigga.goaserv.com^
 ||thatopenly.com^
 ||thawnappy.com^
@@ -37825,6 +37966,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||thebutterchurn.goaserv.com^
 ||thecarconnections.com^
 ||thecatmachine.com^
+||theciumperseuscorton.cyou^
 ||thecoreadv.com^
 ||thecrazychili.com^
 ||thedirecthor.com^
@@ -37992,6 +38134,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ticketjolly.com^
 ||ticketssponge.com^
 ||ticketswinning.com^
+||tickleddunairwae.cyou^
 ||ticklesign.com^
 ||tidaltv.com^
 ||tidewayamounts.com^
@@ -38042,7 +38185,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||timot-cvk.info^
 ||tineye.com/api/v1/affiliate
 ||tineye.com/api/v1/keyword_search/
-||tinfulsreflooduphang.cyou^
 ||ting13.cc/public/tingshu/foor.js
 ||tingchina.com/images/aibaoliang.gif
 ||tingchina.com/js/*220-
@@ -38060,7 +38202,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||tingroom.com/tingroom/ad/
 ||tingswifing.click^
 ||tinkerwidth.com^
-||tinkleahold.cyou^
 ||tinksbosxxesz.website^
 ||tinoeuihzkbup.website^
 ||tinsmanstoking.click^
@@ -38095,6 +38236,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||titanads4.com^
 ||titangods.com^
 ||titaniamampus.com^
+||titlikebifrostwiddy.cfd^
 ||titmenmachzor.com^
 ||titsintops.com/phpBB2/nb/
 ||titssolutes.cyou^
@@ -38185,6 +38327,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||tljdgfkcl.com^
 ||tljsxt.icu^
 ||tllafmrvtuqco.site^
+||tlloqkofstoym.online^
 ||tllsubjijyxqq.site^
 ||tlomdebs.com^
 ||tlq8ufqddj.com^
@@ -38263,6 +38406,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||toguefallace.cfd^
 ||toibjavyncxnc.site^
 ||toiletpaper.life^
+||toitpinax.click^
 ||toitransit.com^
 ||tokenads.com^
 ||tolerancewarily.com^
@@ -38405,6 +38549,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||toutiaoyule.com/n/dspshow.
 ||towardmould.com^
 ||towedpuree.com^
+||towelrygemmily.click^
 ||towm85.xyz^*.gif
 ||townnews.com/tucson.com/content/tncms/live/libraries/flex/components/ads_dfp/
 ||towslowmen.cfd^
@@ -38426,7 +38571,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||tpcserve.com^
 ||tpdads.com^
 ||tpdwm.com^
-||tpficxckbemow.site^
 ||tphurqalq.com^
 ||tpic.kszvmqo.cn^$third-party
 ||tpic.mhslbqk.cn^
@@ -39131,6 +39275,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||twelvedawn.com^
 ||twfqi9im3v.com^
 ||twhyhf.icu^
+||twiddlysansars.com^
 ||twifoilnewsboycandiot.qpon^
 ||twigcrucialpal.com^
 ||twigwisp.com^
@@ -39171,7 +39316,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||tx-kmpaudio.pull.yximgs.com^
 ||tx99y.net^
 ||txahz.com/static/image/tp/
-||txapmczlkxoux.space^
 ||txd8s0oif.com^
 ||txh201a51k.com^
 ||txivjvgsknejc.site^
@@ -39194,6 +39338,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||tybanfsgwdplt.site^
 ||tybffeppxwzmm.website^
 ||tychon.bid^
+||tyculoescvwxj.website^
 ||tydouke.com^
 ||tyj.cxxciyprg1nbhmw.cyou^
 ||tylulewe.com^
@@ -39303,7 +39448,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||uaemmecrxspgy.online^
 ||uagusoermohqt.website^
 ||uahiuqocrhwey.site^
-||uahvjbwddzoki.com^
 ||uatwechiwfeef.space^
 ||uawdbluyply.com^
 ||ub1.job592.com^
@@ -39321,6 +39465,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||uboiujkzwbp.com^
 ||ubqmwnbcbc.com^
 ||ubsqyiakrbdvc.site^
+||ubsshxzjpwdjt.website^
 ||ubudibhf1b.com^
 ||ubyf.cn^
 ||ubyo.goasrv.com^
@@ -39369,11 +39514,13 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||udvgqxiykaq.com^
 ||udvjfomfikxim.site^
 ||udxbyiawbxrnp.space^
+||udyfuqdqndbwef.com^
 ||udzpel.com^
 ||ue.17173cdn.com/a/www/index/*/js/seed.js
 ||ue8im.com^
 ||ueaeahze.com^
 ||ueavzmpxbrtgt.site^
+||uebinwthqivby.online^
 ||ueepclyhmpycf.website^
 ||uefa.com/imgml/uefacom/sponsors/
 ||uel-uel-fie.com^
@@ -39390,13 +39537,13 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ufauolqhhcpmd.space^
 ||ufckhyzvrpcpg.space^
 ||ufcz6v9zgg3gjwl9bnw76t7wb.cfd^
-||uffpoomcsktub.site^
 ||ufhwghrdkqdvs.online^
 ||ufihgd3ck.com^
 ||ufile.cc/crod.js
 ||ufile.cc/pps.js
 ||ufjgcmdyvcwij.space^
 ||uflvaqq.com^
+||ufmysjho.com^
 ||ufpcdn.com^
 ||ufpjykmvpkaxk.site^
 ||ufthraevuy.com^
@@ -39412,6 +39559,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ug6zg26aq8.com^
 ||ugazuogyeeadt.online^
 ||ugdkfgcxs.com^
+||ugdrawhpbipyl.website^
 ||ughapud.com^
 ||ughlongedge.com^
 ||uglytraining.com^
@@ -39420,6 +39568,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ugzmqcshtlyuo.online^
 ||uhbzffgjbaqlu.space^
 ||uhcjmheehtfow.space^
+||uhdlbvtikywgo.website^
 ||uhfydnwcpafcs.space^
 ||uhijbypctseox.space^
 ||uhiwh2tsu.com^
@@ -39453,6 +39602,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||uj2h8xm8w.com^
 ||uj6i2bo3o.com^
 ||ujbybzwbejtnm.space^
+||ujesfksoqoehq.website^
 ||ujfyzxfc01.com^
 ||ujgrpzbfpjajz.space^
 ||ujhu.cn^
@@ -39584,6 +39734,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||undrawsastral.cyou^
 ||undrestbtl.com^
 ||unecne.com/wp-content/uploads/*ad-
+||uneheabmusewm.website^
 ||unenviable89.com^
 ||unequalbrake.com^
 ||unequaltrail.com^
@@ -39719,6 +39870,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||unusedstone.com^
 ||unusuallypilgrim.com^
 ||unusualtitle.com^
+||unwaresunasked.com^
 ||unwetpantasdietic.cyou^
 ||unwieldyhealth.com^
 ||unwieldyimpulse.com^
@@ -39727,6 +39879,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||unwindmangeyobus.cfd^
 ||unwritmirific.com^
 ||uocvxgnxtnhxo.website^
+||uodoyxmfezcgd.online^
 ||uojmfkqolclhk.online^
 ||uojybigasgycc.site^
 ||uoosqk.xyz^
@@ -39774,6 +39927,8 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||upmostwedels.cfd^
 ||uponomanytetor.com^
 ||uppitytime.com^
+||uppoproble.cfd^
+||upreachtottum.com^
 ||uprimp.com^
 ||uprivaladserver.net^
 ||upscaledigest.com^
@@ -39781,6 +39936,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||upsight.com^
 ||upskittyan.com^
 ||upsups.click^
+||uptakenipples.cfd^
 ||uptime.hubhubhub.name^
 ||uptimecdn.com^
 ||uptopopunder.com^
@@ -39843,6 +39999,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||usefulotter.com^
 ||usefulspeak.com^
 ||usefulstream.com^
+||usefulxericwabuma.cfd^
 ||useijbmkbdwhj.space^
 ||usejj.makepolo.cn^
 ||usejj.wangkl.com^
@@ -39889,6 +40046,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||uterusarchgodardour.cyou^
 ||uthorner.info^
 ||utility.rogersmedia.com/wrapper.js
+||utimkjmuclppp.online^
 ||utksgr.com^
 ||utl-1.com^
 ||utlove02.com^$third-party
@@ -39928,7 +40086,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||uuoozz.com/L7QQ.js
 ||uutgblvypeoss.site^
 ||uuvuuxi7z.com^
-||uuwkfikpnefdd.space^
 ||uuxs8.net/*/c.js?v=
 ||uuyfkmaacszat.space^
 ||uuzzelntjacau.online^
@@ -39986,7 +40143,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||uzbenafwjkskb.space^
 ||uzhrtuyij.com^
 ||uzitkove-vozy.go-static.info^
-||uzjzdtaiijqhy.online^
 ||uzlycrnh.com^
 ||uzrtgekpw.com^
 ||uzt7ud70j1.com^
@@ -40179,15 +40335,17 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||vcplcahjboitn.website^
 ||vcsc1fp2f.com^
 ||vcvbnmto.xyz^$third-party
+||vcwqniiujwzuj.space^
 ||vcwvxvwpdliks.online^
-||vcytzeabqa.in^
 ||vcz9kuhac.com^
 ||vczvg.yjpuhv7e4hxmk83rnqh1jb84.cyou^
 ||vd09de2i0.com^
 ||vdbaa.com^
+||vddflvrowlynf.website^
 ||vdfgjn.icu^
 ||vdfnethzjsbng.online^
 ||vdhatq0co.com^
+||vdhldbmhrkvpn.website^
 ||vdianying.cc/img/youhuiquan250.gif
 ||vdianying.cc/wp-content/plugins/wp-adblock-dedect/
 ||vdkemngocopsz.online^
@@ -40214,6 +40372,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||veilspeascod.click^
 ||veirkaey.com^
 ||vejovisspikerolpae.cyou^
+||vejvhbnnwqyhp.space^
 ||velatekanjiforwake.cfd^
 ||veldpj.icu^
 ||velocecdn.com^
@@ -40234,6 +40393,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||venea.net/web/ab_message?
 ||veneriskilldee.com^
 ||venetomotorpassion.goaserv.com^
+||vengedramentorthros.cfd^
 ||vengeful-egg.com^
 ||vengefulgrass.com^
 ||vengian.goaserv.com^
@@ -40285,6 +40445,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||vetiydkdof.com^
 ||vetoermysore.com^
 ||vetoersegues.com^
+||vetxhz8ppvveez2.rest^
 ||veuf2obzc8.com^
 ||veuocqovhua.com^
 ||vexilladuper.cyou^
@@ -40331,6 +40492,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||vhdtukjxfzesr.online^
 ||vhdvjc.com^
 ||vhfdpjmfdcovi.website^
+||vhfsjduysnnem.space^
 ||vhgayoksmram.com^
 ||vhgu5ivtew.com^
 ||vhjjbdxycpdfrg.com^
@@ -40380,6 +40542,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||vid12101hl.com^
 ||vid12110hl.com^
 ||vidcpm.com^
+||vidcrunch.com/api/adserver/
 ||vidcrunch.com/integrations/*_Responsive_*_DFP_$domain=discuss.com.hk
 ||video-ads-module.ad-tech.nbcuni.com^
 ||video-ads.a2z.com^
@@ -40414,7 +40577,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||videovein.com^
 ||videowood.me/assets/js/popup.js
 ||videowood.tv/popjavascript
-||vidload.online/anti-adblock.js
 ||vidoomy.com/api/adserver/
 ||vidoomy.com^$third-party
 ||vidora.com^$third-party
@@ -40439,6 +40601,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||vihiei5ek3.com^
 ||viiadaof.com^
 ||viiczfvm.com^
+||viidoqay.com^
 ||viidsyej.com^
 ||viifwjox.com^
 ||viijxyqp.com^
@@ -40460,7 +40623,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||vilytaku.com^
 ||vimanahuacaperiwig.cfd^
 ||vimmajbrih.in^
-||vimvqukyxpaso.site^
 ||vinanb.icu^
 ||vindexmesode.com^
 ||vindicosuite.com^
@@ -40568,6 +40730,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||vkandian.cn/peitu/
 ||vkbbizgcwwidc.online^
 ||vkcdnservice.com^
+||vkdxqjzmyrxcg.online^
 ||vkdytplocrhlhm.com^
 ||vkeqoidm.com^
 ||vkgtrack.com^
@@ -40657,6 +40820,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||volatilevessel.com^
 ||volcano93.top^
 ||volgreal.com^$third-party
+||volleyball32.com^
 ||volna.go-static.info^
 ||volume68.top^
 ||volumntime.com^
@@ -40714,6 +40878,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||vpvlxuooad.com^
 ||vpw1lig85.com^
 ||vpx4fmj4z6.com^
+||vpxforgxmlezv.website^
 ||vpxyw6rbv3.com^
 ||vpy105341.com^
 ||vq1qi.pw^
@@ -40733,6 +40898,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||vrtcal.com^
 ||vrtzads.com^
 ||vrufe4ikql.com^
+||vruipkstltkax.site^
 ||vrvofaksxlcnt.space^
 ||vrzuhj.icu^
 ||vs*.bozhou666.com^$third-party
@@ -40780,7 +40946,9 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||vubhsoczpqfoa.space^
 ||vubwogkktknsu.online^
 ||vudbctybnxdon.space^
+||vudizaymmmdyh.space^
 ||vuhbgtsi.xyz^$third-party
+||vuhcddhaxdpev.website^
 ||vuhhryua.com^
 ||vuielmilg.com^
 ||vuihoclambanh.go-static.info^
@@ -40843,8 +41011,8 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||vxydbok.com^
 ||vxyojxqlcredy.online^
 ||vyahvbtrxjuml.site^
+||vyandboduppai.online^
 ||vyczp.cn^
-||vydpijvunxcem.site^
 ||vyekmahherpns.online^
 ||vyhvdpjjgxqup.site^
 ||vyhxgozjtaxyc.online^
@@ -40893,6 +41061,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||w2qyyljk71.com^
 ||w3.ting55.com^
 ||w3fov7zal.com^
+||w3schools.com/lib/sparteo.css
 ||w3xue.com/js/pro541.js
 ||w4b52osbr5.com^
 ||w4nw434j7n.com^
@@ -40939,11 +41108,11 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||w9uz2f.cn^$~third-party
 ||wa.kuwo.cn/lyrics/img/kwgg/
 ||waarshag.cfd^
-||waasitcawi.cfd^
 ||wabayoagrest.com^
 ||wabbersedgy.com^
 ||wabblysavvieskloesse.cfd^
 ||wabffoesnkgda.online^
+||wabifacto.com^
 ||wabronagynary.cyou^
 ||waceggtwvsqoz.online^
 ||wackercuir.cyou^
@@ -40958,7 +41127,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wagerinjects.rest^
 ||wahfputqy.com^
 ||wahoha.com^
-||wahwahcentime.cfd^
 ||wahyupratama15.goaserv.com^
 ||waiads.com^
 ||waiatamikvoth.cyou^
@@ -41078,6 +41246,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||watchfultidybullet.com^
 ||watchingthat.net^
 ||watchvideoplayer.com^
+||wateqxjyigzzb.website^
 ||waterfall33.com^
 ||waterfall90.top^
 ||waterfallalder.com^
@@ -41287,6 +41456,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wenog.com^
 ||wenoolgo.icu^
 ||wenshenbang.com^$third-party
+||wenshushu.cn/ap/ad|
 ||wenxue.weimeifan.net^
 ||wenxue.youzhicn.com^
 ||werefilledwit.org^
@@ -41354,7 +41524,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wheelbarrow64.com^
 ||wheelroot.com^
 ||wheetlebongos.cfd^
-||whelpeyr.com^
 ||whelveoxymorabombora.cyou^
 ||whemmelhamza.com^
 ||whensobrehon.rest^
@@ -41368,6 +41537,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||whimmedamies.cfd^
 ||whimsicalcanyon.com^
 ||whimsicalgrove.com^
+||whimsicalsing.pro^
 ||whimsicalvantage.com^
 ||whimsicalzenith.com^
 ||whimsygadget.com^
@@ -41472,6 +41642,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||win-dsp.branchdsp.io^
 ||win-rtb2-apac.affinity.net^
 ||win-rtb2-eu.affinity.net^
+||win-rtb2-eu.branchdsp.io^
 ||win-rtb2-eu.convergeselect.com^
 ||win-rtb2-useast.adsync.global^
 ||win-rtb2-useast.branchdsp.io^
@@ -41479,6 +41650,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||win2008.info/gongyi.gif
 ||win23118190.go-static.info^
 ||win23118190.goaserv.com^
+||wincersalmahs.cyou^
 ||windacerbity.com^
 ||windbeetle.com^
 ||winding-hurt.com^
@@ -41494,7 +41666,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wingbowsteroidskirled.cfd^
 ||wingsathirddro.com^
 ||wingsmob.com^
-||wingymallees.com^
+||winlxhlbgmpzc.online^
 ||winneradsmedia.com^
 ||winnersofvouchers.com^
 ||winniephc.com^
@@ -41506,6 +41678,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||winwin7.com/statics/js/user/xz.
 ||winzessolicit.com^
 ||wiocha.pl/js/placements.js
+||wiqldilunexpc.site^
 ||wiqqcwenkdkcl.website^
 ||wiqwxalxcjmsw.online^
 ||wiragsxauxran.online^
@@ -41543,6 +41716,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wittypopcorn.com^
 ||wivowu.my^
 ||wixlabs-adsense-v3.uc.r.appspot.com^
+||wixryklofyrlu.space^
 ||wiystvphakzgc.site^
 ||wizardbuck.com^
 ||wizardstrategy.com^
@@ -41566,6 +41740,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wkjwumtex3.com^
 ||wkkfypqwrmgud.online^
 ||wkola.goasrv.com^
+||wkwpknmerekpp.online^
 ||wkxoekfewmfur.space^
 ||wkzkzrljw8cwfhvxozk5.n1nnwoo665q5r982xh2.cfd^
 ||wkzw.me^
@@ -41660,7 +41835,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||woodfrost.info^
 ||woodishrhaphes.click^
 ||woodsfalsie.com^
-||woodsscant.cfd^
 ||woodsunset.com^
 ||woodymotherhood.com^
 ||woofbeginner.com^
@@ -41749,6 +41923,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wq26xa0tr.com^
 ||wqahdceczbxar.com^
 ||wqecuoywtysai.online^
+||wqiokgkjwskxp.online^
 ||wqiyduxiyg.com^
 ||wqkbncbarqqzb.space^
 ||wqmzaoyqsnubw.website^
@@ -41788,6 +41963,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wrongpotato.com^
 ||wrongwound.com^
 ||wroxhambarns.go-static.info^
+||wrsgmzehddwhg.space^
 ||wrsy5mdrj1.com^
 ||wrufer.com^
 ||wruzanrip.in^
@@ -41801,6 +41977,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wsa1ov5uo.com^
 ||wsacjdg.cn^
 ||wsakskmiyxegs.space^
+||wsbjknoa.com^
 ||wsdpepznqkrzy.space^
 ||wsezwshs.com^
 ||wsgxkdyvmeyct.online^
@@ -41884,7 +42061,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wwasimhci.in^
 ||wwavo59q3.com^
 ||wweakefn.com^
-||wwesvxfqdabhf.space^
 ||wwija.com^
 ||wwlottiwu.com^
 ||wwpiptrvhxuil.online^
@@ -42075,6 +42251,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wx.sina.com.cn/iframe/pdps/
 ||wx33a.com^
 ||wx6hczwhh.com^
+||wxabfbrldodcvx.com^
 ||wxc.cc/scripts/gg.
 ||wxcurrpeywzyi.space^
 ||wxfdmri.xyz^
@@ -42105,7 +42282,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wylct1tjdf.com^
 ||wynnscanela.com^
 ||wynvalur.com^
-||wynvpuollzthr.online^
 ||wyol.*/m.js
 ||wyqaafplm.live^
 ||wyqqanziid.com^
@@ -42119,6 +42295,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||wzehmoil.com^
 ||wzjs1.oss-accelerate.aliyuncs.com^
 ||wzkqcamv.com^
+||wzobijbpa.in^
 ||wztcxplxtlwei.site^
 ||wzzsehjozo.com^
 ||x.appbrain.com^
@@ -42183,6 +42360,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xapads.com^
 ||xapi.juicyads.com^
 ||xaprio.net^
+||xaqkwjawsrhey.online^
 ||xarvilo.com^
 ||xasuzvoqreybj.space^
 ||xatosmxz.in^
@@ -42211,6 +42389,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xbqxuijefttnf.online^
 ||xbtw.com^
 ||xbuqi.ihqm85jbqurbnr.cyou^
+||xbwyduczwyzkf.website^
 ||xbylfjliltytf.space^
 ||xbzoiljwuzlpf.website^
 ||xc.macd.cn^
@@ -42245,6 +42424,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xclikgrueb.com^
 ||xcnfzp.icu^
 ||xcom2.goaserv.com^
+||xctycawyrlsel.com^
 ||xcuaxkknloypd.site^
 ||xcultur.com^
 ||xcum.com/_a_xb/
@@ -42292,10 +42472,13 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xdyn03130jy.com^
 ||xdyn03131jy.com^
 ||xdytt.com/b_*.js
+||xdzrviphnjqpn.com^
 ||xeb3x4yj4t.com^
 ||xebmcayqpzmlf.site^
 ||xedyfishyupuk.space^
 ||xeezzflortuwv.online^
+||xefazgxjxoogf.website^
+||xeiypfhwaibnu.website^
 ||xejaxlfypblfvg.com^
 ||xejgagdvlelvc.site^
 ||xemafimbles.click^
@@ -42400,7 +42583,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xiaoxiaks.com/1.js
 ||xiaoz.top/assets/imgurl.js
 ||xiazaizhijia.com/w2/js/wxzzj.js
-||xiazyrkcer.com^
 ||xibuvdzihpjlrq.com^
 ||xibvdjz2x2.com^
 ||xidmbgigfwiwk.website^
@@ -42536,6 +42718,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xlpu.cc/adv/
 ||xlrdr.com^
 ||xlrm-tech.com^
+||xlsnerjiixtti.website^
 ||xlvaaarmxtewv.site^
 ||xlviiirdr.com^
 ||xlviirdr.com^
@@ -42566,6 +42749,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xml-eu-v4.adxcircle.com^
 ||xml-eu-v4.adxmetric.com^
 ||xml-eu-v4.adxpoint.com^
+||xml-eu-v4.agilitydigitalmedia.com^
 ||xml-eu-v4.amazeadx.com^
 ||xml-eu-v4.anytheengmedia.com^
 ||xml-eu-v4.axiombid.com^
@@ -42696,7 +42880,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xml-v4.bid4advertising.com^
 ||xml-v4.bidargo.com^
 ||xml-v4.blastmedia.site^
-||xml-v4.blitzspectra.com^
 ||xml-v4.boldthrives.com^
 ||xml-v4.cashlelo.com^
 ||xml-v4.clearbidtechnologies.com^
@@ -42949,6 +43132,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xplme.xyz^
 ||xpvv0rkn.fun^
 ||xpzhnvaxh.com^
+||xpzmufm67g6ttcy218my.rest^
 ||xpzodh.icu^
 ||xq5yvjuhqj1x22qv.cfd^
 ||xqaumfyji.com^
@@ -42964,6 +43148,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xr40kfkxeo.com^
 ||xr6urwu85226qn4623ru.cfd^
 ||xrb5zmxe2j.com^
+||xrdiqxtgwothp.space^
 ||xremkpsleaexc.site^
 ||xrfm1oenzrrf5bknnpl.rest^
 ||xrghhenchuigi.com^
@@ -42973,6 +43158,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xroeuwrqxugmz.space^
 ||xrtb.io^
 ||xrymwt5bap.com^
+||xrzzgxgunarth.online^
 ||xs.houyi.baofeng.net^
 ||xs213.javgg.club^
 ||xs27ycutl.com^
@@ -43039,7 +43225,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xumaqzaq.in^
 ||xunsu.cc/js/indexbottom.js
 ||xupancnosdncb.website^
-||xupwpaxm.in^
 ||xuswervestuners.cfd^
 ||xuxarainhaencantada.goaserv.com^
 ||xuzhi.net/uploadfile/poster/960x50.jpg
@@ -43090,6 +43275,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||xxhlzgycshjxr.space^
 ||xxhrd.com/ns.php?p=
 ||xxir.com/static/images/ad.
+||xxjlzxrqxzebk.site^
 ||xxkvyzguumtzi.website^
 ||xxlydlisfnszh.site^
 ||xxp4802or.com^
@@ -43300,10 +43486,12 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||yccplpnabsqttm.com^
 ||yccz.net/xml/
 ||yceml.net^
+||ycfiypjzxtsuw.website^
 ||ycglik.icu^
 ||ycgobfvjtgbjk.online^
 ||ycikokryl.com^
 ||yclosetjlffru.online^
+||ycmkdxtgkbigq.space^
 ||ycqurwvvwgjvi.site^
 ||ycy.frh6o16rvwvj2n1tpzy179fh.cyou^
 ||yczl5qg8jr.com^
@@ -43349,6 +43537,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||yengo.com^$third-party
 ||yentesreheard.com^
 ||yeql3hzbd.com^
+||yequininhithe.cfd^
 ||yernbiconic.com^
 ||yernkalend.com^
 ||yes1.feng.com^$domain=feng.com
@@ -43509,6 +43698,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ykemtastozpwb.space^
 ||ykevhhz9x.com^
 ||ykfqztvfj.com^
+||yknqgkiumy.com^
 ||yktj.yzz.cn^
 ||ykvnnpnblexxg.website^
 ||ykxwn.com^
@@ -43650,6 +43840,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||ypq72b6ningrip8jy.cfd^
 ||yptpolepzupbx.site^
 ||yptqys.tianqistatic.com^
+||ypvxkgo8j3951h3cqb1c4.rest^
 ||ypyryrauhherr.online^
 ||yq1d0yvwx.com^
 ||yqcsxbtjfqldn.online^
@@ -43771,7 +43962,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||yutew.cc^$third-party
 ||yuwangshe.net/astyle/wap.
 ||yuwenbin.host^
-||yuwpcczbgmolj.com^
 ||yuwseujcjavak.space^
 ||yuxomrgsfvnxu.space^
 ||yuzaslirmmsek.website^
@@ -43804,6 +43994,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||yximgs.com/bs2/adcarsku/*.gif
 ||yximgs.com/bs2/adcarsku/sku1563a96c-38ca-4563-a4b5-522208113126.
 ||yxkckeaeq.com^
+||yxotplbeomsyt.space^
 ||yxppsujpuvdpe.space^
 ||yxshufang.com/public/060819.js
 ||yxtmums.com^
@@ -43850,6 +44041,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||yzpsb.net/js/shang.js
 ||yzpsb.net/js/system.js
 ||yzs.com/d/file/2020/06/21/5358e14b4556663a91f145f0635f95de.jpg
+||yzuaryawncwdm.space^
 ||yzvcweqojsuhy.space^
 ||yzvgtlkgokmvk.space^
 ||yzvzefxldlvko.space^
@@ -43931,6 +44123,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||zap.buzz^$subdocument,domain=~zap.buzz
 ||zap.cdn.zynga.com^
 ||zapfzecciajw.in^
+||zaqzlyibiizhg.online^
 ||zarpop.com^
 ||zas4hfcxr.com^
 ||zasqpmhvxuikt.space^
@@ -43976,7 +44169,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||zcpajilbszv.com^
 ||zcqfkdehhsbno.site^
 ||zcswet.com^
-||zcyllaortfdtu.site^
 ||zdcj.net/html/weibo
 ||zdcj.net^*/ad
 ||zdg2g7v5xe.com^
@@ -44066,6 +44258,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||zfru.cn^
 ||zfs.goasrv.com^
 ||zfzuptvwpwtja.site^
+||zfzwyyylsglga.space^
 ||zg.mmyuer.com^
 ||zg22tq.z6ttlthmvpztfvg6739n9z34n4l686.cyou^
 ||zgadzxwiwesme.space^
@@ -44158,6 +44351,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||zinnrakakurnm.online^
 ||zinoe.cn^
 ||zinovu.com^
+||zip65pe9m6opzro1pc97y28fbzinu9quy.cfd^
 ||zipcrypticbroadsheet.com^
 ||zipobfrcbodrvq.com^
 ||zipperxray.com^
@@ -44211,6 +44405,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||zkxweadue.com^
 ||zkyghqcgeaabl.site^
 ||zl7k9ylk.vmkb79qlewqqwqxmql6pyy1i1lb11.cyou^
+||zlajwweistivw.website^
 ||zlbnjb.icu^
 ||zlclerizmeifa.space^
 ||zlclgzs.cn^
@@ -44381,6 +44576,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||zskll.cn/fast-cgi/*$script
 ||zsmzhziueahck.website^
 ||zsskpezylxdts.space^
+||zsvwiiqkwzswu.site^
 ||zsz8xljo8y.top^
 ||zt2088.com^
 ||ztdtzegka.com^
@@ -44423,6 +44619,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||zvm7q8e4gubxu2tol9gifrbie.fkqcl67fljr5t2.cyou^
 ||zvptrf.icu^
 ||zvrl.cn^
+||zvuetusqlgzzu.site^
 ||zvvsmauxxoagh.site^
 ||zvwhrc.com^
 ||zvwjrwav.com^
@@ -44446,6 +44643,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||zwuesdewosddn.site^
 ||zwviaudbvtrbf.website^
 ||zwxtfp.icu^
+||zwyozjasthhy.in^
 ||zwzqbnnqausqn.site^
 ||zx.docin.com^
 ||zx3o9i43h.com^
@@ -44454,7 +44652,6 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||zxcfjzube.com^
 ||zxfzgfvajcrlo.website^
 ||zxggtzxmgijtea.com^
-||zxgzgkqiqaqck.online^
 ||zxkzwcrsumucc.website^
 ||zxphiz.tech^
 ||zxvdpwesxvppt.space^
@@ -44486,6 +44683,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||zzgorjvsxhfas.online^
 ||zzhengre.com^
 ||zzhizbzowrzlvy.com^
+||zzhtrzbnwgqjj.website^
 ||zzjgigxgomlde.site^
 ||zzlctetvwshhm.online^
 ||zzsky.com/images/a_d_
@@ -44501,7 +44699,7 @@ zhaotianbao1.cn/*/ywy*.apk$~third-party
 ||zzzyk.com/js/
 ! >>>>>> 域名规则 结束 <<<<<<
 
-! >>>>>> 网站单独规则 · 1.3w (13412) <<<<<<
+! >>>>>> 网站单独规则 · 1.3w (13416) <<<<<<
 001go.com,0855yx.com,dgyunxinwl.com,feilao.space,lookjq.com,ndzszxw.com,sjfaze.com,ttwfw.com,xtdltc.com##*[style*="z-index: 214748"]
 015.by,0312.ua,032.ua,0332.ua,0342.ua,0352.ua,0362.ua,0372.ua,0382.ua,0412.ua,04141.com.ua,0432.ua,04563.com.ua,04596.com.ua,04597.com.ua,04598.com.ua,0462.ua,0472.ua,048.ua,04868.com.ua,0512.com.ua,05136.com.ua,05161.com.ua,0522.ua,0532.ua,05366.com.ua,0542.ua,05447.com.ua,0552.ua,056.ua,0564.ua,0566.com.ua,0569.com.ua,057.ua,061.ua,06153.com.ua,0619.com.ua,0623.com.ua,06236.com.ua,06237.com.ua,06239.com.ua,06242.ua,06252.com.ua,06267.com.ua,06272.com.ua,06274.com.ua,06277.com.ua,0629.com.ua,0642.ua,06452.com.ua,0652.ua,0692.ua,1rnd.ru,3652.ru,3654.ru,3849.com.ua,44.ua,4594.com.ua,5692.com.ua,62.ua,6262.com.ua,6264.com.ua,65.media,7232.kz,8422city.ru,anapa.life,angarsk38.ru,bazhopol.ru,city01.am,city41.ru,comores24.com,go01.ru,go11.kz,go212.by,go216.by,go26.ru,go31.ru,go61.ru,go7812.ru,godublin.info,golondon.info,goriga.info,gorod3466.ru,gorodarmavir.ru,goroddomodedovo.ru,goshymkent.kz,inaktau.kz,inalmaty.kz,inastana.kz,inatyrau.kz,infolyubertsy.ru,inform69.ru,vilniuje.info,yocity12.ru##.bung-container
 01tube.com##.__inst-container
@@ -48462,6 +48660,7 @@ fishki.net###fixed-mobile
 fishki.net##.mobile-float-nav.visible-xs.visible
 fishpi.cn##.module:has(> .ad)
 fistingplanet.com,fxpornhd.com,hdporner.me,myhentai.us,pornmk.com,pornolatinox.com,rahaporn.com,taboovideosx.com,thevoyeurmania.com,wankzone.com##.happy-related-videos-mobile
+fitbook.de,myhomebook-magazine.com,myhomebook.de,petbook.de,techbook.de###banner_btf
 fitnesslove.net###slide_wrap:has(> div[id^="div-imp-smarttag"])
 flatpanelshd.com##.adbox_index
 flickr.com##.banner-ad-enabled
@@ -52423,7 +52622,6 @@ myhentaigallery.com##a[href^="https://candyai.gg/"]
 myhentaigallery.com##center:has(> a[href="/page/17"])
 myhentaigallery.com##center:has(> div.gallery2-container)
 myhome.nifty.com##.article-top-smp-adnw-container
-myhomebook-magazine.com,myhomebook.de,petbook.de,techbook.de###banner_btf
 myhomebook-magazine.com,myhomebook.de,petbook.de,techbook.de##.my-3:has(> #banner_btf:only-child)
 myhomebook.de##.article__content > p > iframe[src^="https://embed.contentverticals.de"]
 myicloud.info,boyfuck.me,casopismetropola.sk,javboys.tv,lacrima.jp,the-mystery.org,airportwebcams.net,animalwebcams.net,naruldonghua.com,chikianimation.com,varnascan.*,summertoon.*,donghuaworld.com###footer + div[id][class*=" "]
@@ -54530,6 +54728,9 @@ rou.video##.grid > div[class^="col-span"]:has(> div[class] > ins)
 rou.video##.w-full:has(> a[href^="/api/hop/"])
 rou.video##a[href^="/"] + div[style]
 rou.video##a[href^="/api/hop/"]
+rou.video##aside > section div.border-b:has(> div.min-w-0[style^="overflow-anchor:"])
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div.min-w-0[style="overflow-anchor:"])
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div[class][style="display:contents"] > a[href^="/api/hop/"])
 rou.video##div[data-slot="dialog-positioner"]
 rouman5.com##.col-md-4 > div.row:has(> div.col > div[style] > ins[id])
 routinehub.co##.rh-ad-slot
@@ -57263,6 +57464,7 @@ xn--pckua2a7gp15o89zb.com##.p-related_adBanner_wrap
 xn--pckua2a7gp15o89zb.com##section.p-result_card:has(> div[data-ad-ping-data])
 xn--r8jwklh769h2mc880dk1o431a.com,onagazou.info,mrank.tv,erodera.net,fig-memo-r18.site###overlay_area
 xn--w8jtkjf8c570x.com##div[id$="mobile_banner_top"]
+xnxx-ru.com###site-nav > a[target="_blank"]
 xnxx-ru.com,xnxx.*,xnxx.com,xvideos.com,xvideos2.com###ad-footer
 xnxx-ru.com,xnxx.*,xv-ru.com,xvideos.com,xvideos.es,xvideos2.com##.e-banner-game
 xnxx.*###content-ad-top-zone-contener
@@ -57916,7 +58118,7 @@ zzbaike.com##.ceo-margin-bottom:has(img[width="340"])
 zzyiwan.com##div[style="width: 100%; overflow: hidden; padding-top: 0px; position: relative; top: 0px; z-index: 9999;"]
 ! >>>>>> 网站单独规则 结束 <<<<<<
 
-! >>>>>> 通用Css规则 · 5.8k (5779) <<<<<<
+! >>>>>> 通用Css规则 · 5.8k (5780) <<<<<<
 ###ADbox
 ###ADtip
 ###Ad-Container
@@ -61326,6 +61528,7 @@ zzyiwan.com##div[style="width: 100%; overflow: hidden; padding-top: 0px; positio
 ##.page-nav ~ .addbox[style]
 ##.page-top-ads
 ##.page-wwads
+##.page__top > div.universal-ad
 ##.pagead_3
 ##.pagecon + .ad1
 ##.pane-emediate
