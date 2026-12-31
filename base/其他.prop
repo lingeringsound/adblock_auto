@@ -1,11 +1,11 @@
 [Adblock Plus 2.0]
-! Checksum: mfJ5ayFd7OI33DsagxSYMQ
+! Checksum: spH1pMlxkAQPl7UDTXNCFA
 ! Title: 自用去广告Adblock规则
-! Version: 20261223221055
+! Version: 20270101001817
 ! Expires: 7 days (update frequency)
-! Last modified: 2026-12-23 22:10:55
+! Last modified: 2027-01-01 00:18:17
 ! Human Count: 1.0w
-! Blocked Filters: 10680
+! Blocked Filters: 10683
 ! Description: 自用adblock规则
 ! Homepage: https://lingeringsound.github.io/adblock_auto
 ###ADbox
@@ -6656,6 +6656,7 @@ $third-party,~script,~stylesheet,domain=xs77.cc|xs77.com|xs77.buzz|xs77.cn|xs77.
 @@/api/models?$domain=tik.porn
 @@/api/v2/models-online?$domain=tik.porn
 @@/common/*/common/*.js$domain=mp.weixin.qq.com
+@@/content_ad_$domain=qq.com
 @@/image/20*-*-*/*/$domain=1688.com|91dia.wiki|ascm8.wiki|coolapk.com|galleryepic.com|galleryepic.one|galleryepic.xyz|kuaikanmanhua.com|mvxzsp.com|qnxz.top|taobao.com|tmall.com|tudou.com|weme-quan.com|youku.com|znds.com|zwymg.cc
 @@/index.m3u8
 @@/js/chunk-vendors.js?$domain=dbankcdn.cn|dbankcdn.com|dbankcdn.com.cn|huawei.cn|huawei.com|huawei.com.cn
@@ -9236,6 +9237,7 @@ youtube.com##body > ytd-app > #content.ytd-app.style-scope > ytd-page-manager#pa
 youtube.com##ytd-rich-grid-row > #contents > ytd-rich-item-renderer:has(> #content > ytd-display-ad-renderer)
 youtube.com##ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer)
 youtube.com##ytd-rich-item-renderer:has(ytd-display-ad-renderer)
+youzidj.com##aside[aria-label*="推广"],iframe[title*="推广"]
 ypcgw.com##[class$="_acmsd"]
 ysgcfun.com##body > [style*="base64"]
 ysgcfun.com,czzytv77.com,cupfoxappp.com##table:has(> tbody > tr > td > .cvbcvxvb)
@@ -10658,6 +10660,7 @@ zzyiwan.com##div[style="width: 100%; overflow: hidden; padding-top: 0px; positio
 ||yourporn.to/script*/ad*.js
 ||yourporngod.com/cdn-cgi/apps/head/*.js
 ||yousuu.com/safe/index.html
+||youzidj.com/_advertising
 ||yu.paeqmjq.cn^
 ||yungreencn.net^
 ||yutew.cc^$third-party
